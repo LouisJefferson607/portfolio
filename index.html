@@ -276,6 +276,16 @@ footer.site a{color:var(--ink3)}
 .can{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
 .can li{height:32px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;background:var(--pc);color:var(--on-pc);font-size:14px;font-weight:500}
 
+/* companies */
+.logos{padding-top:clamp(40px,4.6vw,64px)}
+.logos-title{font-size:15px;line-height:1.4;font-weight:500;color:var(--ink3);text-align:center;letter-spacing:.01em;margin:0 0 clamp(22px,2.6vw,34px)}
+.logo-grid{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(22px,2.6vw,36px) clamp(18px,2.4vw,36px);align-items:center;justify-items:center;max-width:1180px}
+.logo-grid li{display:flex;align-items:center;justify-content:center;height:44px;width:100%;min-width:0}
+.logo-grid img{height:24px;width:auto;max-width:100%;object-fit:contain;filter:brightness(0);opacity:.48;transition:opacity .2s}
+.logo-grid img.mid{height:30px}
+.logo-grid img.tall{height:40px}
+.logo-grid li:hover img{opacity:.8}
+
 /* how it got here, what I learned */
 .journey{margin-top:clamp(48px,5.5vw,80px)}
 .j-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:24px}
@@ -363,6 +373,7 @@ html.js .reveal.in{opacity:1;transform:none}
   .iter:not(.v){grid-auto-columns:minmax(240px,40%);overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*clamp(20px,4vw,56px));padding:0 clamp(20px,4vw,56px) 14px;scroll-padding-inline:clamp(20px,4vw,56px);scrollbar-width:thin}
   .iter:not(.v) li{scroll-snap-align:start}
   .learn ul,.learn ul.l4,.trio{grid-template-columns:minmax(0,1fr)}
+  .logo-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .learn ul{gap:18px}
 }
 @media (max-width:640px){
@@ -425,6 +436,28 @@ html.js .reveal.in{opacity:1;transform:none}
     <a class="tile t-b" href="#deal"><img src="img/deal-ui.webp" width="1600" height="863" alt="Tac Deal Animator building a cruise deal: package details, matched footage and a video preview"><span class="tag">Tac Deal Animator</span></a>
     <a class="tile t-c" href="#rates"><img src="img/rates-check.webp" width="1600" height="1000" alt="Ahipara Rates: rates read from a supplier's sheet, shown beside the sheet for checking"><span class="tag">Ahipara Rates</span></a>
   </div>
+</section>
+
+<section class="wrap logos reveal" aria-labelledby="logos-title">
+  <h2 class="logos-title" id="logos-title">Companies I've worked with</h2>
+  <ul class="logo-grid">
+    <li><img src="img/logos/ignite.svg" alt="Ignite Travel Group" loading="lazy"></li>
+    <li><img src="img/logos/ahipara.webp" alt="Ahipara Luxury Travel" class="mid" loading="lazy"></li>
+    <li><img src="img/logos/royal-caribbean.svg" alt="Royal Caribbean" loading="lazy"></li>
+    <li><img src="img/logos/explorations.webp" alt="Explorations by Norwegian" loading="lazy"></li>
+    <li><img src="img/logos/9news.svg" alt="9News" loading="lazy"></li>
+    <li><img src="img/logos/sunrise.webp" alt="Sunrise" class="mid" loading="lazy"></li>
+    <li><img src="img/logos/suns.webp" alt="Gold Coast Suns" class="tall" loading="lazy"></li>
+    <li><img src="img/logos/mycruises.svg" alt="MyCruises" loading="lazy"></li>
+    <li><img src="img/logos/myholiday.svg" alt="MyHoliday" loading="lazy"></li>
+    <li><img src="img/logos/myqueensland.svg" alt="MyQueensland" loading="lazy"></li>
+    <li><img src="img/logos/myfiji.svg" alt="MyFiji" loading="lazy"></li>
+    <li><img src="img/logos/mybali.svg" alt="MyBali" loading="lazy"></li>
+    <li><img src="img/logos/myhawaii.svg" alt="MyHawaii" loading="lazy"></li>
+    <li><img src="img/logos/mymaldives.svg" alt="MyMaldives" loading="lazy"></li>
+    <li><img src="img/logos/mythailand.svg" alt="MyThailand" loading="lazy"></li>
+    <li><img src="img/logos/myvanuatu.svg" alt="MyVanuatu" loading="lazy"></li>
+  </ul>
 </section>
 
 <section class="wrap section" id="work">
