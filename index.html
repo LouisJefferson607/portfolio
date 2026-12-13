@@ -1,803 +1,1095 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Louis Jefferson — Videographer &amp; Editor</title>
-<meta name="description" content="Louis Jefferson — videographer and editor. Gold Coast, Australia.">
-<link rel="canonical" href="https://louisjefferson.com/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Louis Jefferson portfolio</title>
+<meta name="description" content="Louis Jefferson builds creative tools and AI workflows for travel brands: Ignite Travel Group, Ahipara Luxury Travel, and his own projects.">
+<meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://louisjefferson.com/">
-<meta property="og:title" content="Louis Jefferson — Videographer &amp; Editor">
-<meta property="og:description" content="Videographer and editor. Gold Coast, Australia.">
-<meta property="og:image" content="https://louisjefferson.com/assets/og-image.jpg">
+<meta property="og:title" content="Louis Jefferson">
+<meta property="og:description" content="I build the tools behind travel marketing. Videographer at Ignite Travel Group, Gold Coast, Australia.">
+<meta property="og:image" content="https://louisjefferson.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f2f0eb">
-
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..600&family=Schibsted+Grotesk:ital,wght@0,400..600;1,400..500&display=swap" rel="stylesheet">
-
-<script>document.documentElement.className+=' js';</script>
-
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@8..144,300..700&display=swap">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-/* ===========================================================
-   LOUIS JEFFERSON
-   Bone paper, big quiet type, edge-to-edge picture.
-   Static HTML/CSS/JS. No build step.
-   =========================================================== */
-
 :root{
-  --bone:#f2f0eb;
-  --bone-2:#eae7e0;
-  --ink:#1b1916;
-  --ink-2:#767065;
-  --ink-3:#a8a299;
-  --line:rgba(27,25,22,.13);
-  --serif:'Newsreader',Georgia,'Times New Roman',serif;
-  --sans:'Schibsted Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --pad:clamp(20px,4.5vw,76px);
-  --ease:cubic-bezier(.19,.72,.16,1);
+  color-scheme:light;
+  --bg:#fff;--s1:#f8fafd;--s2:#f0f4f9;--s3:#e9eef6;--s4:#dde3ea;
+  --ink:#1f1f1f;--ink2:#444746;--ink3:#5f6368;--line:#dadce0;--line2:#c4c7c5;
+  --pri:#0b57d0;--pri-h:#0842a0;--pc:#d3e3fd;--on-pc:#041e49;
+  --dark:#131314;--dark2:#1e1f20;--dark3:#2a2b2d;--dink:#e3e3e3;--dink2:#c4c7c5;--dpri:#a8c7fa;
+  --r-xl:32px;--r-l:24px;--r-m:16px;--r-s:8px;
+  --font:"Google Sans Flex","Google Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --ease:cubic-bezier(.2,0,0,1);
+  --e1:0 1px 2px rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15);
+  --e2:0 1px 2px rgba(60,64,67,.3),0 2px 6px 2px rgba(60,64,67,.15);
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 18px/1.6 var(--font);color:var(--ink2);background:var(--bg);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-optical-sizing:auto;overflow-x:hidden}
+h1,h2,h3,h4{color:var(--ink);font-weight:400;margin:0}
+h1{font-size:clamp(44px,6.6vw,100px);line-height:1;letter-spacing:-.035em}
+h2{font-size:clamp(36px,4.4vw,64px);line-height:1.04;letter-spacing:-.03em}
+h3{font-size:clamp(21px,1.75vw,26px);line-height:1.25;letter-spacing:-.01em;font-weight:450}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+a{color:var(--pri);text-decoration:none;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+img{display:block;max-width:100%;height:auto}
+figure{margin:0}
+figcaption{font-size:15px;line-height:1.45;color:var(--ink3);margin-top:12px}
+:focus-visible{outline:2px solid var(--pri);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.eyebrow{font-size:15px;font-weight:500;color:var(--ink3);margin:0 0 18px;letter-spacing:.005em}
+.lead{font-size:clamp(19px,1.45vw,22px);line-height:1.5;color:var(--ink2)}
+.muted{color:var(--ink3)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sr:focus{position:fixed;left:16px;top:12px;width:auto;height:auto;clip:auto;z-index:100;background:#fff;color:var(--pri);padding:10px 16px;border-radius:999px;box-shadow:var(--e2)}
 
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{
-  margin:0;background:var(--bone);color:var(--ink);
-  font-family:var(--sans);font-size:clamp(15px,1vw,16.5px);line-height:1.62;
-  letter-spacing:-.006em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
-  overflow-x:hidden;
-}
-body.locked{overflow:hidden}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
-h1,h2,h3{margin:0;font-family:var(--serif);font-weight:300;letter-spacing:-.028em;line-height:.98}
-p{margin:0}
-::selection{background:var(--ink);color:var(--bone)}
+/* buttons and chips */
+.btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px;border-radius:999px;font:500 16px/1 var(--font);letter-spacing:.005em;border:0;cursor:pointer;text-decoration:none!important;transition:background .2s var(--ease),box-shadow .2s var(--ease),color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-filled{background:var(--pri);color:#fff}
+.btn-filled:hover{background:var(--pri-h);box-shadow:var(--e1)}
+.btn-tonal{background:var(--pc);color:var(--on-pc)}
+.btn-tonal:hover{background:#c2d7fb;box-shadow:var(--e1)}
+.btn-outline{background:transparent;color:var(--pri);box-shadow:inset 0 0 0 1px var(--line2)}
+.btn-outline:hover{background:#edf2fc}
+.btn-light{background:#fff;color:var(--dark)}
+.btn-light:hover{background:var(--dink)}
+.btn-dark-outline{color:var(--dpri);box-shadow:inset 0 0 0 1px #5e5f61;background:transparent}
+.btn-dark-outline:hover{background:rgba(168,199,250,.08)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{height:32px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;box-shadow:inset 0 0 0 1px var(--line2);font-size:14px;font-weight:500;color:var(--ink2);white-space:nowrap}
 
-.pad{padding-inline:var(--pad)}
-.hold{max-width:1680px;margin:0 auto}
+/* app bar */
+.appbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);transition:box-shadow .25s var(--ease)}
+.appbar.scrolled{box-shadow:0 1px 0 var(--line)}
+.appbar .wrap{height:72px;display:flex;align-items:center;gap:24px}
+.brand{font-size:20px;font-weight:500;color:var(--ink);letter-spacing:-.01em;white-space:nowrap;text-decoration:none!important;display:flex;align-items:center;gap:12px}
+.brand i{width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:600 13px/1 var(--font);font-style:normal;letter-spacing:.02em}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{height:40px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;color:var(--ink2);font-size:15px;font-weight:500;text-decoration:none!important;transition:background .2s var(--ease),color .2s}
+.nav a:hover{background:var(--s2);color:var(--ink)}
+.nav a.on{background:var(--pc);color:var(--on-pc)}
+.appbar .btn{height:40px;padding:0 20px;font-size:15px}
+.menu{display:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.menu:hover{background:var(--s2)}
+.menu svg{width:24px;height:24px;margin:auto;display:block}
 
-/* the only chrome on the page */
-.label{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:500}
-.meta{font-size:12.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-2);font-weight:500}
+/* hero */
+.hero{padding-top:clamp(48px,7vw,104px)}
+.hero h1{max-width:13.5em}
+.hero .lead{max-width:40em;margin:28px 0 36px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(48px,6vw,80px);height:clamp(380px,40vw,580px)}
+.tile{position:relative;display:block;border-radius:var(--r-xl);overflow:hidden;background:var(--s3);text-decoration:none!important;isolation:isolate}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.tile:hover img{transform:scale(1.035)}
+.tile .tag{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--ink);font-size:14px;font-weight:500;box-shadow:var(--e1)}
+.tile .tag::after{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z'/%3E%3C/svg%3E") center/contain no-repeat}
+.t-a{grid-column:1/9;grid-row:1/3}
+.t-b{grid-column:9/13;grid-row:1/2}
+.t-c{grid-column:9/13;grid-row:2/3}
+.t-a img{object-position:left center}
+.t-b img,.t-c img{object-position:left top}
 
-#grain{
-  position:fixed;inset:-40%;z-index:80;pointer-events:none;opacity:.34;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
-}
+/* sections */
+.section{padding-top:clamp(88px,11vw,160px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+.sec-head .lead{margin:0}
+.sec-head .chips{margin-top:20px}
 
-/* cursor disc — replaces every play badge on the page */
-#cur{
-  position:fixed;top:0;left:0;z-index:120;pointer-events:none;
-  width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;
-  background:rgba(27,25,22,.76);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
-  color:var(--bone);
-  display:flex;align-items:center;justify-content:center;
-  font-size:8px;letter-spacing:.11em;text-transform:uppercase;font-weight:500;
-  opacity:0;transform:translate(-200px,-200px) scale(0);transition:opacity .35s var(--ease);
-}
-#cur.on{opacity:1}
-@media (hover:none),(pointer:coarse){
-  #cur{display:none}
-  .film .shot::after{
-    content:'Play';position:absolute;left:12px;bottom:12px;z-index:2;
-    background:rgba(27,25,22,.76);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
-    color:var(--bone);padding:5px 11px;border-radius:999px;
-    font-size:8px;letter-spacing:.11em;text-transform:uppercase;font-weight:500;
-  }
-}
+/* work cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;background:var(--s2);border-radius:var(--r-xl);overflow:hidden;color:inherit;text-decoration:none!important;transition:background .25s var(--ease)}
+.card:hover{background:var(--s3)}
+.card .pic{margin:12px 12px 0;border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:var(--s4)}
+.card .pic img{width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .9s var(--ease)}
+.card:hover .pic img{transform:scale(1.04)}
+.card .body{padding:22px 28px 28px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .org{font-size:14px;font-weight:500;color:var(--ink3)}
+.card h3{font-size:24px}
+.card p{margin:0;font-size:16px;line-height:1.55;color:var(--ink2)}
+.card .go{margin-top:auto;padding-top:14px;font-size:15px;font-weight:500;color:var(--pri);display:inline-flex;align-items:center;gap:6px}
+.card.text .pic{display:grid;place-items:center;background:var(--pc);color:var(--on-pc)}
+.card.text .pic b{font-size:clamp(40px,4vw,60px);font-weight:400;letter-spacing:-.03em;line-height:1}
+.card.text .pic span{display:block;font-size:15px;font-weight:500;margin-top:8px;text-align:center}
 
-/* ---------- nav ---------- */
-#nav{
-  position:fixed;top:0;left:0;right:0;z-index:70;
-  display:flex;align-items:center;justify-content:space-between;gap:24px;
-  padding:clamp(16px,2vw,26px) var(--pad);
-  transition:background .5s var(--ease),padding .5s var(--ease);
-}
-#nav.stuck{
-  background:rgba(242,240,235,.78);backdrop-filter:blur(14px) saturate(1.1);
-  -webkit-backdrop-filter:blur(14px) saturate(1.1);padding-block:clamp(11px,1.3vw,16px);
-}
-.mark{font-family:var(--serif);font-size:clamp(15px,1.15vw,18px);letter-spacing:-.018em;font-weight:400}
-#nav ul{display:flex;gap:clamp(16px,2.2vw,34px);list-style:none;margin:0;padding:0}
-#nav ul a{
-  font-size:12.5px;letter-spacing:.11em;text-transform:uppercase;font-weight:500;color:var(--ink-2);
-  transition:color .35s var(--ease);
-}
-#nav ul a:hover,#nav ul a.cur{color:var(--ink)}
-@media (max-width:640px){#nav li:not(:last-child){display:none}}
+/* case studies */
+.case-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(32px,4vw,48px)}
+.case-head .lead{margin:0 0 20px}
+.shot{background:var(--s2);border-radius:var(--r-xl);padding:clamp(12px,2.2vw,32px)}
+.shot img{border-radius:14px;box-shadow:var(--e2);width:100%}
+.shot figcaption{padding:4px 6px 0}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,64px);margin-top:clamp(40px,4.5vw,64px)}
+.grid2 h3{margin-bottom:12px}
+.grid2 p{font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(40px,4.5vw,64px);padding:0;list-style:none}
+.stats li{border-top:1px solid var(--line);padding-top:20px}
+.stats b{display:block;font-size:clamp(38px,3.8vw,56px);font-weight:400;letter-spacing:-.03em;line-height:1.05;color:var(--ink)}
+.stats span{display:block;font-size:15px;line-height:1.45;color:var(--ink3);margin-top:10px}
+.strip{display:flex;gap:16px;margin-top:clamp(28px,3vw,40px);align-items:flex-start}
+.strip figure{flex:var(--f,1) 1 0;min-width:0}
+.strip-sub{flex:2.12 1 32px;display:flex;gap:16px;align-items:flex-start;min-width:0}
+.strip img{width:100%;border-radius:16px;background:var(--s3)}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{counter-increment:s;position:relative;padding:2px 0 0 52px;font-size:17px;line-height:1.55}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--pc);color:var(--on-pc);font-size:15px;font-weight:500;display:grid;place-items:center}
+.steps b{color:var(--ink);font-weight:500}
+.facts{margin:0;display:grid;gap:0}
+.facts div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{font-size:15px;font-weight:500;color:var(--ink3)}
+.facts dd{margin:0;font-size:16px;color:var(--ink)}
+.callout{background:var(--s2);border-radius:var(--r-l);padding:24px 28px;font-size:17px}
+.callout b{color:var(--ink);font-weight:500}
 
-/* ---------- hero ---------- */
-#hero{
-  position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
-  padding:clamp(88px,12vh,150px) var(--pad) clamp(28px,4vh,56px);overflow:hidden;
-}
-.hero-pic{position:absolute;top:0;right:0;bottom:0;width:min(42vw,720px);overflow:hidden}
-.hero-pic img{width:100%;height:100%;object-fit:cover;object-position:52% 42%;filter:saturate(.9) contrast(1.02)}
-.hero-pic::before{
-  content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(to bottom,rgba(242,240,235,.72) 0%,rgba(242,240,235,0) 24%);
-}
-.js .hero-pic{clip-path:inset(0 0 100% 0);animation:wipeUp 1.5s .15s var(--ease) forwards}
-.js .hero-pic img{transform:scale(1.1);animation:settle 2.4s .15s var(--ease) forwards}
-@keyframes wipeUp{to{clip-path:inset(0 0 0 0)}}
-@keyframes settle{to{transform:scale(1)}}
+/* Ahipara bento */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:16px}
+.bx{background:var(--s2);border-radius:var(--r-xl);padding:clamp(24px,2.4vw,36px);display:flex;flex-direction:column;gap:12px;min-width:0;overflow:hidden}
+.bx h3{font-size:24px}
+.bx p{font-size:16px;line-height:1.6;margin:0}
+.bx .pic{margin-top:auto;border-radius:18px;overflow:hidden;box-shadow:var(--e1);background:var(--s4)}
+.bx .pic img{width:100%}
+.bx.dark{background:#0b1f2a;color:#d6dde0}
+.bx.dark h3{color:#fff}
+.b-7{grid-column:span 7}.b-5{grid-column:span 5}.b-4{grid-column:span 4}.b-6{grid-column:span 6}.b-8{grid-column:span 8}.b-12{grid-column:span 12}
+.bx .pic.flush{margin:auto calc(-1*clamp(24px,2.4vw,36px)) calc(-1*clamp(24px,2.4vw,36px));border-radius:0;box-shadow:none}
+.kicker{font-size:14px;font-weight:500;color:var(--ink3)}
+.r2{grid-row:span 2}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px clamp(32px,4vw,64px);align-items:start}
+.split .big{display:block;font-size:clamp(38px,3.8vw,56px);font-weight:400;letter-spacing:-.03em;line-height:1.05;color:var(--ink);margin-top:20px}
+.split .big+span{display:block;font-size:15px;color:var(--ink3);margin-top:8px}
+.bx .steps li{font-size:16px}
+.bx.dark .kicker{color:#9fb2bb}
 
-.hero-in{position:relative;z-index:2;max-width:min(66vw,1180px)}
-#hero h1{
-  font-size:clamp(3.2rem,13.4vw,15rem);font-weight:300;line-height:.86;letter-spacing:-.045em;
-  font-variation-settings:'opsz' 72;
-}
-/* overflow:hidden drives the rise-in, but line-height .86 makes the box shorter than
-   the glyphs, which shears ascenders and the J descender. Pad the clip box past the ink
-   and pull it back with a matching negative margin so layout is untouched. */
-#hero h1 span{display:block;overflow:hidden;padding-block:.14em;margin-block:-.14em}
-#hero h1 i{display:block;font-style:normal}
-.js #hero h1 i{transform:translateY(135%);animation:rise 1.25s var(--ease) forwards}
-.js #hero h1 span:nth-child(2) i{animation-delay:.11s}
-@keyframes rise{to{transform:translateY(0)}}
+/* dark book band */
+.band{margin:clamp(88px,11vw,160px) clamp(8px,1.4vw,24px) 0;background:var(--dark);border-radius:clamp(28px,3vw,48px);color:var(--dink2);padding:clamp(64px,8vw,120px) 0 clamp(32px,4vw,56px)}
+.band h2{color:#fff}
+.band .eyebrow{color:#9aa0a6}
+.band .lead{color:var(--dink2)}
+.band .sec-head{align-items:end}
+.spread{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.spreads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.spreads img{border-radius:12px}
+.band figcaption{color:#9aa0a6}
+.band .note{margin-top:clamp(36px,4vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center;background:var(--dark2);border-radius:var(--r-l);padding:24px 28px;font-size:16px}
+.band .note b{color:#fff;font-weight:500}
 
-.hero-foot{
-  position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
-  margin-top:clamp(26px,4vh,52px);max-width:min(66vw,1180px);
-}
-.js .hero-foot{opacity:0;animation:fade 1.1s .75s var(--ease) forwards}
-@keyframes fade{to{opacity:1}}
-.hero-foot .meta{line-height:1.9}
-.cue{
-  writing-mode:vertical-rl;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-3);
-  display:flex;align-items:center;gap:10px;
-}
-.cue::after{content:'';width:1px;height:46px;background:var(--ink-3);animation:drop 2.8s var(--ease) infinite}
-@keyframes drop{
-  0%{transform:scaleY(0);transform-origin:top}
-  45%{transform:scaleY(1);transform-origin:top}
-  55%{transform:scaleY(1);transform-origin:bottom}
-  100%{transform:scaleY(0);transform-origin:bottom}
-}
+/* after hours */
+.lab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.lab .card .pic{aspect-ratio:16/10}
+.lab .card.phones .pic{display:flex;gap:10px;justify-content:center;align-items:flex-start;padding:14px 14px 0;background:#e8eef7}
+.lab .card.phones .pic img{width:31%;height:auto;object-fit:contain;border-radius:10px;box-shadow:var(--e1)}
+.gal-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:clamp(36px,4vw,56px)}
+.gal-bar p{margin:0;font-size:15px;color:var(--ink3)}
+.gal-nav{display:flex;gap:8px}
+.icon-btn{width:48px;height:48px;border-radius:50%;border:0;background:var(--s2);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s var(--ease)}
+.icon-btn:hover{background:var(--s3)}
+.icon-btn:disabled{opacity:.38;cursor:default;background:var(--s2)}
+.icon-btn svg{width:24px;height:24px}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 20px;margin-top:16px;scrollbar-width:thin}
+.gallery figure{flex:none;scroll-snap-align:start}
+.gallery img{height:clamp(240px,24vw,340px);width:auto;border-radius:18px;background:var(--s3)}
+.gallery figcaption{max-width:28em}
 
-/* short, wide windows: the name is sized by width but the hero's budget is height,
-   so scale both back rather than push the meta line below the fold. */
-@media (min-width:861px) and (max-height:760px){
-  #hero h1{font-size:clamp(2.6rem,10vw,7rem)}
-}
+/* more */
+.more{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.more .bx{grid-column:span 2}
+.more .bx h3{font-size:21px}
+.more .bx .meta{font-size:14px;color:var(--ink3);margin-top:auto;padding-top:8px}
+.more .bx.b-img{grid-column:span 3}
+.more .bx:nth-last-child(-n+2){grid-column:span 3}
+.more .b-img .pic{margin-top:8px;aspect-ratio:16/9}
+.more .b-img .pic img{height:100%;object-fit:cover;object-position:center top}
 
-@media (max-width:860px){
-  #hero{min-height:96svh}
-  #hero h1{font-size:clamp(3.4rem,17vw,7rem)}
-  .hero-pic{width:100%;left:0;top:auto;height:46svh;bottom:0}
-  .hero-pic::before{display:none}
-  .hero-pic::after{content:'';position:absolute;inset:0;
-    background:linear-gradient(to bottom,var(--bone) 0%,rgba(242,240,235,0) 40%)}
-  .hero-in{max-width:100%}
-  .hero-foot{margin-bottom:44svh}
-  .cue{display:none}
-}
+/* films */
+.films{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.film{display:block;color:inherit;text-decoration:none!important}
+.film .pic{border-radius:20px;overflow:hidden;aspect-ratio:16/9;background:var(--s3);position:relative}
+.film .pic img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.film:hover .pic img{transform:scale(1.04)}
+.film .pic::after{content:"";position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231f1f1f' d='M8 5v14l11-7z'/%3E%3C/svg%3E") 55% 50%/20px no-repeat;box-shadow:var(--e1)}
+.film b{display:block;font-size:17px;font-weight:500;color:var(--ink);line-height:1.35;margin-top:14px}
+.film span{font-size:14px;color:var(--ink3)}
 
-/* ---------- showreel (full bleed, sits directly under the hero) ---------- */
-#reel{position:relative}
-.reel-stage{
-  position:relative;width:100%;height:min(84svh,940px);overflow:hidden;cursor:pointer;
-  background:var(--bone-2);
-}
-.reel-stage video,.reel-stage img{width:100%;height:100%;object-fit:cover;display:block}
-.reel-stage:focus-visible{outline:2px solid var(--ink);outline-offset:-4px}
-.reel-cap{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;
-  padding-top:clamp(14px,1.9vh,24px);padding-bottom:clamp(20px,3vh,44px)}
-.reel-cap h2{font-size:clamp(1.9rem,5vw,4.4rem);font-weight:300;letter-spacing:-.034em;
-  font-variation-settings:'opsz' 60}
-.reel-cap h2 em{font-style:italic}
-.reel-cap .meta{padding-bottom:.4em}
-@media (max-width:860px){.reel-stage{height:min(62svh,620px)}}
+/* about and contact */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.about .prose p{font-size:19px;line-height:1.6}
+.contact{margin-top:clamp(88px,11vw,160px);background:var(--pc);border-radius:clamp(28px,3vw,48px);padding:clamp(48px,6vw,96px) clamp(28px,5vw,80px);display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:32px;align-items:end;color:var(--on-pc)}
+.contact h2{color:var(--on-pc)}
+.contact p{font-size:19px;margin:20px 0 0;max-width:32em}
+.contact .btn-filled{background:var(--on-pc)}
+.contact .btn-filled:hover{background:#0b2d6b}
+.contact .btn-outline{color:var(--on-pc);box-shadow:inset 0 0 0 1px rgba(4,30,73,.35)}
+.contact .btn-outline:hover{background:rgba(4,30,73,.06)}
+footer.site{margin-top:clamp(64px,7vw,104px);border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--ink3)}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer.site a{color:var(--ink3)}
 
-/* ---------- client band ---------- */
-.clients{padding:clamp(44px,7vh,96px) 0 clamp(40px,6vh,84px);overflow:hidden}
-.clients .label{text-align:center;margin-bottom:clamp(22px,3vh,38px)}
-.track{display:flex;width:max-content;animation:slide 90s linear infinite}
-.clients:hover .track{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(-50%)}}
-.grp{display:flex;align-items:center;gap:clamp(48px,6vw,110px);padding-right:clamp(48px,6vw,110px)}
-.grp img{height:clamp(17px,1.8vw,27px);width:auto;filter:brightness(0);opacity:.2;transition:opacity .5s var(--ease)}
-.grp img.tall{height:clamp(23px,2.4vw,36px)}
-.grp img:hover{opacity:.55}
+/* lockups and voice */
+.lk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.lk figure{grid-column:span 4;margin:0}
+.lk figure.wide{grid-column:span 6}
+.lk video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:20px;background:#697888}
+.lk figcaption b{color:var(--ink);font-weight:500}
+.h3big{font-size:clamp(28px,2.8vw,40px);line-height:1.1;letter-spacing:-.02em}
+.vo-rules{width:100%;border-collapse:collapse;font-size:16px;margin-top:20px}
+.vo-rules th{font-size:14px;font-weight:500;color:var(--ink3);text-align:left;padding:0 16px 10px 0}
+.vo-rules td{padding:12px 16px 12px 0;border-top:1px solid var(--line);vertical-align:top;line-height:1.45}
+.vo-rules td:first-child{color:var(--ink3);white-space:nowrap}
+.vo-rules td:last-child{color:var(--ink)}
+.player{background:var(--s2);border-radius:var(--r-l);padding:20px 24px;display:grid;gap:12px}
+.player audio{width:100%;height:40px}
+.player p{font-size:15px;margin:0}
+/* compass */
+.shot video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;box-shadow:var(--e2);background:#0c2d77}
+.cg-frames,.passes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.passes{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 16px;margin-top:22px}
+.cg-frames img,.passes img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:var(--s3)}
+.passes figure,.cg-frames figure{margin:0;min-width:0}
+.passes figcaption{font-size:15px}
+.passes figcaption b{color:var(--ink);font-weight:500}
+/* collateral and skills */
+.coll{display:grid;grid-template-columns:.706fr 1.777fr 1.55fr 1.55fr .706fr;gap:16px;align-items:start;margin-top:8px}
+.coll figure{margin:0;min-width:0}
+.coll img{width:100%;border-radius:10px;box-shadow:var(--e1);background:#fff}
+.coll figcaption{font-size:14px;margin-top:10px}
+.skills{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.skills li{padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.55}
+.skills b{display:block;color:var(--ink);font-weight:500;margin-bottom:2px}
+/* morning board feature */
+.lab .feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:stretch}
+.lab .feature .pic{margin:12px;aspect-ratio:16/9;align-self:center}
+.lab .feature .pic img{height:100%;object-position:center}
+.lab .feature .body{padding:28px 32px 32px 16px;justify-content:center}
+.can{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.can li{height:32px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;background:var(--pc);color:var(--on-pc);font-size:14px;font-weight:500}
 
-/* ---------- section heads ---------- */
-.head{padding:clamp(56px,10vh,140px) 0 clamp(24px,3.4vh,44px)}
-.head.tight{padding-bottom:clamp(18px,2.4vh,30px)}
+/* how it got here, what I learned */
+.journey{margin-top:clamp(48px,5.5vw,80px)}
+.j-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin-bottom:24px}
+.j-head span{font-size:15px;color:var(--ink3)}
+.iter{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 24px}
+.iter li{position:relative;padding-top:32px;min-width:0}
+.iter li::before{content:"";position:absolute;left:0;top:3px;width:14px;height:14px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px var(--line2)}
+.iter li::after{content:"";position:absolute;left:22px;right:-16px;top:9px;height:2px;border-radius:2px;background:var(--s4)}
+.iter li:last-child::after{display:none}
+.iter li.now::before{background:var(--pri);box-shadow:0 0 0 4px var(--pc)}
+.iter .when{display:block;font-size:13px;font-weight:500;color:var(--ink3);letter-spacing:.01em;margin-bottom:6px}
+.iter b{display:block;font-size:17px;font-weight:500;color:var(--ink);line-height:1.3;margin-bottom:6px}
+.iter p{margin:0;font-size:15px;line-height:1.5;color:var(--ink2)}
+.iter.v{grid-auto-flow:row;grid-auto-columns:auto;gap:0}
+.iter.v li{padding:0 0 18px 30px}
+.iter.v li:last-child{padding-bottom:0}
+.iter.v li::before{top:4px}
+.iter.v li::after{left:6px;right:auto;top:24px;bottom:2px;width:2px;height:auto}
+.learn{margin-top:16px;background:var(--s2);border-radius:var(--r-xl);padding:clamp(24px,2.8vw,40px)}
+.learn h3{margin-bottom:20px}
+.learn ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(24px,3vw,48px)}
+.learn ul.l4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.learn li{font-size:16px;line-height:1.55;padding-top:16px;border-top:1px solid var(--line2)}
+.learn b{display:block;color:var(--ink);font-weight:500;font-size:17px;line-height:1.35;margin-bottom:6px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mini{background:var(--s2);border-radius:var(--r-xl);padding:clamp(24px,2.4vw,32px);display:flex;flex-direction:column;min-width:0}
+.mini h4{font-size:21px;font-weight:450;line-height:1.25;letter-spacing:-.01em;margin-bottom:22px}
+.mini .iter li::before{background:var(--s2)}
+.mini .iter li::after{background:var(--line)}
+.mini .iter li.now::before{background:var(--pri)}
+.mini .lesson{margin:auto 0 0;padding-top:16px;border-top:1px solid var(--line2);font-size:15px;line-height:1.55}
+.mini .iter{margin-bottom:24px}
+.mini .lesson b{color:var(--ink);font-weight:500}
+.band .iter li::before{background:var(--dark);box-shadow:inset 0 0 0 2px #5e5f61}
+.band .iter li::after{background:#3c4043}
+.band .iter li.now::before{background:var(--dpri);box-shadow:0 0 0 4px rgba(168,199,250,.2)}
+.band .iter b,.band .j-head h3,.band .learn h3,.band .learn b,.band .proof h3{color:#fff}
+.band .iter p,.band .learn li,.band .proof p{color:var(--dink2)}
+.band .iter .when,.band .j-head span{color:#9aa0a6}
+.band .learn{background:var(--dark2)}
+.band .learn li{border-top-color:#3c4043}
+.proof{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;margin-top:clamp(48px,5.5vw,80px)}
+.proof img{width:100%;border-radius:6px;box-shadow:0 18px 44px rgba(0,0,0,.5)}
+.proof h3{margin-bottom:12px}
+.proof p{font-size:17px;max-width:34em}
+.parts{list-style:none;margin:22px 0 0;padding:0;counter-reset:p;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;max-width:40em}
+.parts li{counter-increment:p;padding:11px 0;border-top:1px solid #3c4043;font-size:16px;color:#fff}
+.parts li::before{content:"Part " counter(p,upper-roman) "\00a0\00b7\00a0";color:#9aa0a6}
 
-/* ---------- work ---------- */
-.film{margin:0;padding-bottom:clamp(44px,7vh,110px)}
-.film .shot{position:relative;overflow:hidden;cursor:pointer;background:var(--bone-2);aspect-ratio:16/9}
-.film.bleed .shot{aspect-ratio:2/1}
-@media (max-width:860px){.film.bleed .shot{aspect-ratio:16/10}}
-.film .shot img{
-  width:100%;height:106%;object-fit:cover;position:absolute;top:-3%;left:0;
-  transition:transform 1.4s var(--ease),filter 1.1s var(--ease);
-  filter:saturate(.94) contrast(1.02);
-}
-.film .shot:hover img{filter:saturate(1.03) contrast(1.03)}
-.film .shot:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+html.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.js .reveal{opacity:1;transform:none;transition:none}.tile img,.card .pic img,.film .pic img{transition:none}}
 
-/* Layered cover: photo, then the title, then a cutout of the ship on top, so the mast and
-   radomes pass in front of the letters. Everything lives in the photo's own 3:2 space
-   (.layers), so the three layers stay registered at any crop. Sizes are in cqw of the shot. */
-.film .shot.layered{container-type:inline-size}
-.layers{
-  position:absolute;left:0;top:50%;width:100%;aspect-ratio:3/2;translate:0 -50%;
-  transition:scale 1.6s var(--ease);
+/* responsive */
+@media (max-width:1100px){
+  .cards,.lab{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .more .bx{grid-column:span 3}
+  .more .bx.b-img,.more .bx:last-child{grid-column:span 6}
+  .coll{display:flex;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
+  .coll figure{flex:none}
+  .coll img{height:220px;width:auto}
+  .films{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .b-7,.b-5,.b-4,.b-6,.b-8{grid-column:span 6}
+  .b-full-md{grid-column:span 12}
 }
-.film .shot.layered .layers img{position:absolute;inset:0;top:0;width:100%;height:100%;object-fit:cover}
-.l-title{
-  position:absolute;left:0;right:0;top:22.5%;margin:0;text-align:center;pointer-events:none;
-  font-family:var(--serif);font-weight:300;font-size:14.4cqw;line-height:1;letter-spacing:-.05em;
-  color:#f5f2ec;font-variation-settings:'opsz' 72;
+@media (max-width:900px){
+  .nav{display:none;position:absolute;top:72px;left:12px;right:12px;flex-direction:column;background:#fff;border-radius:24px;padding:10px;box-shadow:0 4px 8px 3px rgba(60,64,67,.15),0 1px 3px rgba(60,64,67,.3)}
+  .nav.open{display:flex}
+  .nav a{height:48px;font-size:17px}
+  .menu{display:block}
+  .appbar .btn{display:none}
+  .sec-head,.case-head,.grid2,.about,.contact{grid-template-columns:minmax(0,1fr)}
+  .contact{align-items:start}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-grid{grid-template-rows:auto auto;height:auto}
+  .t-a{grid-column:1/13;grid-row:auto;aspect-ratio:16/10}
+  .t-b,.t-c{grid-column:span 6;grid-row:auto;aspect-ratio:16/10}
+  .band .note{grid-template-columns:minmax(0,1fr)}
+  .lk figure,.lk figure.wide{grid-column:span 6}
+  .lk figure:first-child{grid-column:span 12}
+  .lab .feature{grid-template-columns:minmax(0,1fr)}
+  .cg-frames,.passes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lab .feature .body{padding:20px 28px 28px}
+  .iter:not(.v){grid-auto-columns:minmax(240px,40%);overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*clamp(20px,4vw,56px));padding:0 clamp(20px,4vw,56px) 14px;scroll-padding-inline:clamp(20px,4vw,56px);scrollbar-width:thin}
+  .iter:not(.v) li{scroll-snap-align:start}
+  .learn ul,.learn ul.l4,.trio{grid-template-columns:minmax(0,1fr)}
+  .learn ul{gap:18px}
 }
-.l-title span{
-  display:inline-block;
-  translate:calc(var(--mx,0) * 1.3cqw) calc(var(--p,0) * -.8cqw);
-  transition:translate .9s var(--ease);
-}
-.l-vig{
-  position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(120% 95% at 50% 42%,rgba(8,14,26,0) 58%,rgba(8,14,26,.26) 100%);
-}
-
-.film figcaption{
-  display:flex;justify-content:space-between;align-items:baseline;gap:clamp(16px,3vw,50px);
-  padding-top:clamp(14px,1.9vh,24px);flex-wrap:wrap;
-}
-.film h2{
-  font-size:clamp(1.9rem,5vw,4.4rem);font-weight:300;letter-spacing:-.034em;line-height:1;
-  font-variation-settings:'opsz' 60;
-}
-.film h2 em{font-style:italic;font-weight:300}
-.film .cap-side{max-width:40ch}
-.film .cap-side .meta{white-space:nowrap}
-.film .note{margin-top:9px;font-size:14.5px;line-height:1.55;color:var(--ink-2);letter-spacing:-.005em}
-
-.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.2vw,40px);
-  padding-bottom:clamp(40px,6vh,90px)}
-@media (max-width:820px){.row3{grid-template-columns:1fr;gap:clamp(30px,5vh,52px)}}
-.row3 .film{padding-bottom:0}
-.row3 .film h2{font-size:clamp(1.35rem,2vw,1.95rem);letter-spacing:-.026em;font-variation-settings:'opsz' 32}
-.row3 .film figcaption{flex-direction:column;align-items:flex-start;gap:8px;padding-top:14px}
-.row3 .film figcaption .meta{padding:0;white-space:normal;font-size:11.5px}
-.row3 .film .cap-side{max-width:100%}
-.row3 .film .note{margin-top:7px;font-size:13.5px}
-
-
-/* ---------- short-form stub grid ---------- */
-.verts{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,22px);
-  padding-bottom:clamp(44px,7vh,110px)}
-@media (max-width:820px){.verts{grid-template-columns:1fr 1fr}}
-.verts figure{margin:0;overflow:hidden;background:var(--bone-2);aspect-ratio:9/16}
-.verts video{width:100%;height:100%;object-fit:cover}
-
-/* ---------- stills ---------- */
-.mosaic{columns:3;column-gap:clamp(8px,1.1vw,18px);padding-bottom:clamp(44px,7vh,110px)}
-@media (max-width:860px){.mosaic{columns:2}}
-@media (max-width:520px){.mosaic{columns:1}}
-.mosaic button{
-  display:block;width:100%;break-inside:avoid;margin-bottom:clamp(8px,1.1vw,18px);
-  cursor:zoom-in;overflow:hidden;background:var(--bone-2);
-}
-.mosaic img{width:100%;height:auto;filter:saturate(.95);
-  transition:transform 1.3s var(--ease),filter 1s var(--ease)}
-.mosaic button:hover img{transform:scale(1.035);filter:saturate(1.05)}
-.mosaic button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-
-/* ---------- ahipara ---------- */
-#ahipara{background:var(--bone-2);padding-bottom:clamp(50px,8vh,120px)}
-.ah-say{
-  font-size:clamp(1.9rem,5.4vw,4.8rem);font-weight:300;line-height:1.02;letter-spacing:-.034em;
-  max-width:17ch;margin-top:clamp(16px,2.2vh,28px);font-variation-settings:'opsz' 60;
-}
-.ah-say em{font-style:italic}
-.ah-note{margin-top:clamp(14px,2vh,22px);max-width:54ch;color:var(--ink-2);
-  font-size:clamp(15px,1.05vw,16.5px);line-height:1.66}
-.ah-bar{display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap;
-  margin-top:clamp(24px,3.4vh,44px)}
-.ah-bar a{position:relative}
-.ah-bar a::after{content:'';position:absolute;left:0;bottom:-4px;width:100%;height:1px;background:currentColor;
-  transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
-.ah-bar a:hover::after{transform:scaleX(1)}
-.ah-imgs{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(10px,1.4vw,22px);
-  margin-top:clamp(26px,4vh,56px)}
-@media (max-width:700px){.ah-imgs{grid-template-columns:1fr}}
-.ah-imgs figure{margin:0;overflow:hidden;background:var(--bone);aspect-ratio:8/5}
-.ah-imgs img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
-.ah-imgs figure:hover img{transform:scale(1.035)}
-
-/* ---------- about ---------- */
-.about{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(26px,5vw,96px);align-items:center;
-  padding-bottom:clamp(50px,8vh,120px)}
-@media (max-width:860px){.about{grid-template-columns:1fr;gap:30px}}
-.about figure{margin:0;overflow:hidden;background:var(--bone-2);aspect-ratio:4/5}
-.about figure img{width:100%;height:100%;object-fit:cover;filter:saturate(.92)}
-.about blockquote{
-  margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(1.65rem,3.6vw,3.2rem);
-  line-height:1.06;letter-spacing:-.03em;max-width:18ch;font-variation-settings:'opsz' 48;
-}
-.about blockquote em{font-style:italic}
-.about p{margin-top:clamp(20px,2.8vh,34px);max-width:46ch;color:var(--ink-2);
-  font-size:clamp(15px,1.08vw,17px);line-height:1.72}
-.about p + p{margin-top:14px}
-
-/* ---------- contact ---------- */
-#contact{padding-bottom:clamp(26px,4vh,46px)}
-.mail{
-  display:block;font-family:var(--serif);font-weight:300;
-  font-size:clamp(1.4rem,5.4vw,5rem);letter-spacing:-.036em;line-height:1;
-  padding:clamp(40px,7vh,110px) 0 clamp(22px,3vh,40px);word-break:break-word;
-  font-variation-settings:'opsz' 60;position:relative;width:max-content;max-width:100%;
-}
-.mail::after{
-  content:'';position:absolute;left:0;bottom:clamp(16px,2.4vh,32px);height:1px;width:100%;
-  background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease);
-}
-.mail:hover::after{transform:scaleX(1)}
-.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
-  border-top:1px solid var(--line);padding-top:clamp(16px,2.2vh,26px)}
-.foot a{color:var(--ink-2);transition:color .35s var(--ease)}
-.foot a:hover{color:var(--ink)}
-.foot .grp2{display:flex;gap:clamp(16px,2.4vw,36px);flex-wrap:wrap}
-
-/* ---------- modal ---------- */
-#modal{position:fixed;inset:0;z-index:140;display:none;align-items:center;justify-content:center;
-  padding:clamp(16px,4.5vw,74px)}
-#modal.open{display:flex}
-#bd{position:absolute;inset:0;background:rgba(242,240,235,.95);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.box{position:relative;width:100%;max-width:1320px;display:flex;justify-content:center}
-.js .box{animation:pop .6s var(--ease)}
-@keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.box.vid{aspect-ratio:16/9;background:var(--bone-2)}
-.box iframe,.box video{width:100%;height:100%;border:0;display:block;background:var(--ink)}
-.box img{width:auto;max-width:100%;max-height:82vh;object-fit:contain}
-#x{position:fixed;top:clamp(16px,2.4vw,34px);right:clamp(16px,4vw,44px);z-index:2;
-  font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--ink-2)}
-#x:hover{color:var(--ink)}
-
-/* ---------- reveals ---------- */
-.js .rv{opacity:0;transform:translateY(26px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
-.js .rv.in{opacity:1;transform:none}
-/* The wipe lives on the media, NEVER on .rvp itself: clipping the observed element
-   to zero area makes IntersectionObserver report intersectionRatio 0 forever, so the
-   reveal can never fire and the picture stays hidden. */
-.js .rvp img,.js .rvp video{
-  clip-path:inset(0 0 100% 0);transform:scale(1.07);
-  transition:clip-path 1.25s var(--ease),transform 1.9s var(--ease);
-}
-.js .rvp.in img,.js .rvp.in video{clip-path:inset(0 0 0 0);transform:scale(1)}
-/* layered cover reveals as one stack, or its title and photo would drift apart mid-wipe */
-.js .rvp.layered .layers img{clip-path:none;transform:none}
-.js .rvp.layered .layers{
-  clip-path:inset(0 0 100% 0);scale:1.07;
-  transition:clip-path 1.25s var(--ease),scale 1.9s var(--ease);
-}
-.js .rvp.layered.in .layers{clip-path:inset(0 0 0 0);scale:1}
-.js .rvp.layered.in:hover .layers{scale:1.018}
-.js .rvp.layered .l-title{opacity:0;transform:translateY(2.4cqw);
-  transition:opacity 1.3s .5s var(--ease),transform 1.6s .5s var(--ease)}
-.js .rvp.layered.in .l-title{opacity:1;transform:none}
-.js [data-d="1"]{transition-delay:.09s}
-.js [data-d="2"]{transition-delay:.18s}
-.js [data-d="3"]{transition-delay:.27s}
-
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
-    transition-duration:.01ms!important}
-  .js .rv{opacity:1;transform:none}
-  .js .rvp img,.js .rvp video{clip-path:none;transform:none}
-  .js .rvp.layered .layers{clip-path:none;scale:1}
-  .js .rvp.layered .l-title{opacity:1;transform:none}
-  .l-title span{translate:none}
-  #cur{display:none}
+@media (max-width:640px){
+  body{font-size:17px}
+  .cards,.lab,.films{grid-template-columns:minmax(0,1fr)}
+  .more .bx,.more .bx.b-img,.more .bx:nth-last-child(n){grid-column:span 6}
+  .lk figure,.lk figure.wide,.lk figure:first-child{grid-column:span 12}
+  .skills{grid-template-columns:minmax(0,1fr)}
+  .vo-rules td:first-child{white-space:normal}
+  .bento .r2{grid-row:auto}
+  .split{grid-template-columns:minmax(0,1fr)}
+  .b-7,.b-5,.b-4,.b-6,.b-8{grid-column:span 12}
+  .t-b,.t-c{grid-column:span 12}
+  .strip{flex-wrap:wrap}
+  .strip>figure{flex:1 1 40%}
+  .strip-sub{flex:1 1 100%}
+  .spreads{grid-template-columns:minmax(0,1fr)}
+  .facts div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .tile .tag{left:12px;bottom:12px;height:32px;font-size:13px;padding:0 12px}
+  .iter:not(.v){grid-auto-columns:76%;gap:0 20px}
+  .iter:not(.v) li::after{right:-12px}
+  .passes{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*clamp(20px,4vw,56px));padding:0 clamp(20px,4vw,56px) 12px;scroll-padding-inline:clamp(20px,4vw,56px);scrollbar-width:thin}
+  .passes figure{scroll-snap-align:start}
+  .proof{grid-template-columns:minmax(0,1fr)}
+  .proof figure{max-width:230px}
+  .parts{grid-template-columns:minmax(0,1fr)}
 }
 </style>
 </head>
 <body>
-
-<div id="grain" aria-hidden="true"></div>
-<div id="cur" aria-hidden="true">Play</div>
-
-<nav id="nav">
-  <a class="mark" href="#top">Louis Jefferson</a>
-  <ul>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#stills">Stills</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+<a class="sr" href="#work">Skip to the work</a>
+<header class="appbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Louis Jefferson, back to top"><i aria-hidden="true">LJ</i>Louis Jefferson</a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#ahipara">Ahipara</a>
+      <a href="#book">Book</a>
+      <a href="#ads">Ads</a>
+      <a href="#lab">After hours</a>
+      <a href="#films">Films</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="btn btn-filled" href="#contact">Get in touch</a>
+    <button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg></button>
+  </div>
+</header>
 
 <main id="top">
-
-<!-- ================= HERO ================= -->
-<section id="hero">
-  <div class="hero-pic"><img src="assets/gallery/web/portrait.jpg" alt="Louis Jefferson on location" fetchpriority="high"></div>
-  <div class="hero-in">
-    <h1><span><i>Louis</i></span><span><i>Jefferson</i></span></h1>
+<section class="wrap hero">
+  <p class="eyebrow">Louis Jefferson · Gold Coast, Australia</p>
+  <h1>I build the tools behind travel marketing.</h1>
+  <p class="lead">I'm a videographer at Ignite Travel Group. In 2026 I built the tools its creative team now uses to make deal videos and partner booklets, and the website, photo library and rates system for my family's luxury travel company in New Zealand. I still shoot and edit.</p>
+  <div class="actions">
+    <a class="btn btn-filled" href="#work">See the work</a>
+    <a class="btn btn-tonal" href="book/">Open the book</a>
   </div>
-  <div class="hero-foot">
-    <p class="meta">Videographer &amp; Editor<br>Gold Coast, Australia</p>
-    <span class="cue">Scroll</span>
-  </div>
-</section>
-
-<!-- ================= SHOWREEL (STUB) =================
-     Waiting on the reel. Two ways to switch it on — pick one, then delete `hidden` above.
-
-     A) LOCAL FILE (best — a silent loop playing full-bleed is the strongest block on the page):
-        put a muted background loop at assets/reel/showreel-loop.mp4 and, if you have a
-        bigger/graded master with sound, put that at assets/reel/showreel.mp4.
-        If there's only one file, point both data-src and data-reel at it.
-
-     B) YOUTUBE / VIMEO: delete the <video> line, drop in
-        <img src="https://img.youtube.com/vi/YOUR_ID/maxresdefault.jpg" alt="Showreel">
-        and swap data-reel="..." for data-video="YOUR_ID" on .reel-stage.
-
-     Update the runtime in the caption, or just delete that <p>. -->
-<section id="reel" hidden>
-  <div class="reel-stage" data-reel="assets/reel/showreel.mp4" role="button" tabindex="0" aria-label="Play showreel">
-    <video data-src="assets/reel/showreel-loop.mp4" muted loop playsinline></video>
-  </div>
-  <div class="pad hold reel-cap">
-    <h2 class="rv">Show<em>reel</em></h2>
-    <p class="meta rv" data-d="1">2026</p>
+  <div class="hero-grid">
+    <a class="tile t-a" href="#ahipara"><img src="img/ahi-home.webp" width="1600" height="1000" alt="The Ahipara Luxury Travel homepage: a helicopter on a snowy ridge and the line Twenty-five years. Not one journey ever repeated." fetchpriority="high"><span class="tag">Ahipara Luxury Travel</span></a>
+    <a class="tile t-b" href="#deal"><img src="img/deal-ui.webp" width="1600" height="863" alt="Tac Deal Animator building a cruise deal: package details, matched footage and a video preview"><span class="tag">Tac Deal Animator</span></a>
+    <a class="tile t-c" href="#rates"><img src="img/rates-check.webp" width="1600" height="1000" alt="Ahipara Rates: rates read from a supplier's sheet, shown beside the sheet for checking"><span class="tag">Ahipara Rates</span></a>
   </div>
 </section>
 
-<!-- ================= CLIENTS ================= -->
-<section class="clients" aria-label="Clients">
-  <p class="label">Clients</p>
-  <div class="track" id="track">
-    <div class="grp">
-      <img src="assets/logos/ignite.svg" alt="Ignite Travel Group" loading="lazy">
-      <img src="assets/logos/9news.svg" alt="9News" loading="lazy">
-      <img src="assets/logos/mycruises.svg" alt="MyCruises" loading="lazy">
-      <img src="assets/logos/royal-caribbean.svg" alt="Royal Caribbean" loading="lazy">
-      <img src="assets/logos/ahipara.png" alt="Ahipara Luxury Travel" loading="lazy">
-      <img src="assets/logos/suns.png" alt="Gold Coast Suns" class="tall" loading="lazy">
-      <img src="assets/logos/sunrise.webp" alt="Sunrise" loading="lazy">
-      <img src="assets/logos/explorations.png" alt="Explorations by Norwegian" loading="lazy">
-      <img src="assets/logos/myfiji.svg" alt="MyFiji" loading="lazy">
-      <img src="assets/logos/myholiday.svg" alt="MyHoliday" loading="lazy">
-      <img src="assets/logos/mymaldives.svg" alt="MyMaldives" loading="lazy">
-      <img src="assets/logos/myqueensland.svg" alt="MyQueensland" loading="lazy">
-      <img src="assets/logos/mybali.svg" alt="MyBali" loading="lazy">
-      <img src="assets/logos/myhawaii.svg" alt="MyHawaii" loading="lazy">
-      <img src="assets/logos/mythailand.svg" alt="MyThailand" loading="lazy">
-      <img src="assets/logos/myvanuatu.svg" alt="MyVanuatu" loading="lazy">
+<section class="wrap section" id="work">
+  <div class="sec-head reveal">
+    <div><p class="eyebrow">Selected work</p><h2>Six projects from 2026</h2></div>
+    <p class="lead">Tools, systems, a book and a film, for Ignite's creative team and my family's company. The numbers come from the projects themselves.</p>
+  </div>
+  <div class="cards">
+    <a class="card reveal" href="#deal"><div class="pic"><img src="img/deal-ui.webp" width="1600" height="863" alt="" loading="lazy"></div><div class="body"><span class="org">Ignite Travel Group</span><h3>Tac Deal Animator</h3><p>A package link in, a pack of deal videos and Facebook ads out. Two to three hours of work now takes about twenty minutes.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#ahipara"><div class="pic"><img src="img/ahi-home.webp" width="1600" height="1000" alt="" loading="lazy"></div><div class="body"><span class="org">Ahipara Luxury Travel</span><h3>A luxury travel company, rebuilt online</h3><p>A new website, a content system with an AI assistant, a captioned partner photo library and a CRM holding every past journey.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#rates"><div class="pic"><img src="img/rates-check.webp" width="1600" height="1000" alt="" loading="lazy"></div><div class="body"><span class="org">Ahipara Luxury Travel</span><h3>Ahipara Rates</h3><p>Claude reads supplier rate sheets, staff check them side by side, and booking-system import files come out the other end.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#book"><div class="pic"><img src="img/book-1.webp" width="1600" height="1055" alt="" loading="lazy"></div><div class="body"><span class="org">Ahipara Luxury Travel</span><h3>By Sea and Air</h3><p>A book chapter set as seven spreads, with a route map that grows as you turn the pages. You can open it here.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#assets"><div class="pic"><img src="img/asset-collector.webp" width="1600" height="930" alt="" loading="lazy"></div><div class="body"><span class="org">Ignite Travel Group</span><h3>Asset Collector and partner booklets</h3><p>One search over about 22,000 ads, emails, posts and press placements, and the partner booklets built from it.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#compass"><div class="pic"><img src="media/cg-poster.webp" width="1280" height="720" alt="" loading="lazy" style="object-position:center"></div><div class="body"><span class="org">Explorations by Norwegian</span><h3>Compass Guides</h3><p>An animated wayfinding film for the TVs on board the ship Regatta, made with generative video.</p><span class="go">Read more</span></div></a>
+  </div>
+</section>
+
+<!-- Tac Deal Animator -->
+<section class="wrap section" id="deal">
+  <div class="case-head reveal">
+    <div><p class="eyebrow">Ignite Travel Group · Live since 3 December 2026</p><h2>Tac Deal Animator</h2></div>
+    <div><p class="lead">Ignite wants a short deal video for every package it advertises on Meta. Made by hand, each one took two to three hours. Designed and built by me, then taken through engineering review.</p>
+    <ul class="chips"><li>16:9</li><li>9:16</li><li>1:1</li><li>Lo-fi reel</li><li>Facebook statics</li></ul></div>
+  </div>
+  <figure class="shot reveal"><img src="img/deal-ui.webp" width="1600" height="863" alt="Tac Deal Animator: the package details on the left, footage matched from the media library along the bottom and the video preview in the middle" loading="lazy"><figcaption>Building a deal: the package details on the left, footage matched from the media library along the bottom, and the preview in the middle.</figcaption></figure>
+  <ul class="stats reveal">
+    <li><b>20 min</b><span>per deal, down from two to three hours by hand</span></li>
+    <li><b>8</b><span>people on the creative team use it</span></li>
+    <li><b>403</b><span>packages found on mycruises.com.au by batch mode, in testing</span></li>
+    <li><b>28</b><span>automated tests before engineering signed it off</span></li>
+  </ul>
+  <div class="grid2 reveal">
+    <div><h3>How it works</h3><p>A designer pastes in the package link. Claude reads the deal off the page: the title, nights, price, inclusions and itinerary. The tool finds footage of the right places in our Getty media library and builds the whole pack with the brand intro, logos, fonts and music: three deal videos at 16:9, 9:16 and 1:1, a lo-fi reel and the static Facebook ads.</p></div>
+    <div><h3>The rules</h3><p>Most of the work was in the rules. I took the inclusion wording for 14 cruise lines from 41 finished deal videos, built in the November 2026 Meta ad guidelines, and stopped a partner's footage turning up in anyone else's deal. Engineering review meant approved connections and keys held by the platform.</p></div>
+  </div>
+  <div class="strip reveal">
+    <figure style="--f:1.78"><img src="img/deal-169-title.webp" width="1200" height="675" alt="A 16:9 title card from an exported deal video" loading="lazy"><figcaption>16:9 title card</figcaption></figure>
+    <figure style="--f:1.78"><img src="img/deal-169-pills.webp" width="1200" height="675" alt="A 16:9 frame showing nights and the bonus value" loading="lazy"><figcaption>16:9 with nights and bonus value</figcaption></figure>
+    <div class="strip-sub">
+    <figure style="--f:.56"><img src="img/deal-916.webp" width="600" height="1067" alt="A 9:16 frame from an exported deal video" loading="lazy"><figcaption>9:16</figcaption></figure>
+    <figure style="--f:.56"><img src="img/deal-reel.webp" width="600" height="1067" alt="A frame from the lo-fi reel" loading="lazy"><figcaption>Lo-fi reel</figcaption></figure>
+    <figure style="--f:1"><img src="img/deal-11.webp" width="800" height="800" alt="A 1:1 frame with a bonus inclusion" loading="lazy"><figcaption>1:1</figcaption></figure>
     </div>
   </div>
-</section>
-
-<!-- ================= WORK ================= -->
-<section id="work" class="pad hold">
-  <div class="head"><p class="label rv">Selected Work</p></div>
-
-  <figure class="film bleed">
-    <div class="shot rvp layered" data-video="uLAG5cc4Fls" data-title="Explorations by Norwegian" role="button" tabindex="0" aria-label="Play Explorations by Norwegian">
-      <div class="layers">
-        <img src="assets/thumbs/explorations/deck-2400.webp"
-             srcset="assets/thumbs/explorations/deck-1400.webp 1400w, assets/thumbs/explorations/deck-2400.webp 2400w"
-             sizes="(min-width:1680px) 1528px, 92vw"
-             alt="The pool deck of Explorations by Norwegian at blue hour">
-        <p class="l-title" aria-hidden="true"><span>Explorations</span></p>
-        <img src="assets/thumbs/explorations/deck-fg-2400.webp"
-             srcset="assets/thumbs/explorations/deck-fg-1400.webp 1400w, assets/thumbs/explorations/deck-fg-2400.webp 2400w"
-             sizes="(min-width:1680px) 1528px, 92vw" alt="" aria-hidden="true">
-        <div class="l-vig"></div>
-      </div>
-    </div>
-    <figcaption>
-      <h2 class="rv">Explorations by <em>Norwegian</em></h2>
-      <div class="cap-side rv" data-d="1">
-        <p class="meta">Director, DP, Editor</p>
-        <p class="note">The launch film for a new cruise line, shot onboard at sea.</p>
-      </div>
-    </figcaption>
-  </figure>
-
-  <figure class="film bleed">
-    <div class="shot rvp" data-video="QxHgJc3cPGg" data-title="Accessible New Zealand" role="button" tabindex="0" aria-label="Play Accessible New Zealand">
-      <img src="https://img.youtube.com/vi/QxHgJc3cPGg/maxresdefault.jpg" alt="Accessible New Zealand" loading="lazy">
-    </div>
-    <figcaption>
-      <h2 class="rv">Accessible <em>New Zealand</em></h2>
-      <div class="cap-side rv" data-d="1">
-        <p class="meta">Director, DP, Editor</p>
-        <p class="note">A travel film built around presenter Sophie Morgan, made with Tourism New Zealand.</p>
-      </div>
-    </figcaption>
-  </figure>
-
-  <figure class="film bleed">
-    <div class="shot rvp" data-video="VNDySGjTS1o" data-title="China Touring" role="button" tabindex="0" aria-label="Play China Touring">
-      <img src="assets/thumbs/china-touring.jpg" alt="China Touring" loading="lazy">
-    </div>
-    <figcaption>
-      <h2 class="rv">China <em>Touring</em></h2>
-      <div class="cap-side rv" data-d="1">
-        <p class="meta">Director, DP</p>
-        <p class="note">Shot across China for the touring division, treatment through to delivery.</p>
-      </div>
-    </figcaption>
-  </figure>
-
-  <div class="row3">
-    <figure class="film">
-      <div class="shot rvp" data-video="wV35UzOP8xc" data-title="Paid Social at Scale" role="button" tabindex="0" aria-label="Play Paid Social at Scale">
-        <img src="assets/thumbs/pmax.jpg" alt="Paid social campaign creative" loading="lazy">
-      </div>
-      <figcaption><h2 class="rv">Paid Social at Scale</h2><div class="cap-side rv"><p class="meta">Editor, Motion</p><p class="note">Hundreds of paid assets, across every format and placement.</p></div></figcaption>
-    </figure>
-    <figure class="film">
-      <div class="shot rvp" data-video="bt8sfZgoK_c" data-title="The Virtual Event" role="button" tabindex="0" aria-label="Play The Virtual Event">
-        <img src="assets/thumbs/virtual-event.jpg" alt="The Virtual Event" loading="lazy">
-      </div>
-      <figcaption><h2 class="rv">The Virtual Event</h2><div class="cap-side rv"><p class="meta">Director, Videographer</p><p class="note">A documentary-style launch, filmed for a live audience.</p></div></figcaption>
-    </figure>
-    <figure class="film">
-      <div class="shot rvp" data-video="2U-MWo9E7KI" data-title="Gold Coast Suns" role="button" tabindex="0" aria-label="Play Gold Coast Suns">
-        <img src="assets/thumbs/suns-partnership.jpg" alt="Gold Coast Suns" loading="lazy">
-      </div>
-      <figcaption><h2 class="rv">Gold Coast Suns</h2><div class="cap-side rv"><p class="meta">Motion, Editor</p><p class="note">LED stadium signage and match-day digital for the AFL club.</p></div></figcaption>
-    </figure>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How it got here</h3><span>From one laptop to the whole team</span></div>
+    <ol class="iter">
+      <li><span class="when">Prototype</span><b>One laptop</b><p>The first version ran on my machine and pulled footage from local drives.</p></li>
+      <li><span class="when">Library</span><b>Footage the team can search</b><p>More than 1,700 videos and images cut, checked and tagged into the media library, so the tool and the designers look in the same place.</p></li>
+      <li><span class="when">Rules</span><b>Learned from finished videos</b><p>Inclusion wording for 14 cruise lines from 41 finished deals, a My Fiji template that handles two-resort deals, and the November Meta ad guidelines.</p></li>
+      <li><span class="when">Footage</span><b>Smarter picks</b><p>Only footage of the right country, a partner's footage only in that partner's deals, and less repetition between packs.</p></li>
+      <li><span class="when">Scale</span><b>Batch mode</b><p>A queue, and a Scan site button that lists every package on the site. A test run built seven Explorations deal packs.</p></li>
+      <li class="now"><span class="when">3 December</span><b>Through engineering review</b><p>Approved connections in place of outside page readers, and keys held by the platform. Handed over on 2 December, live the next day.</p></li>
+    </ol>
   </div>
-  <!-- A 7th film (BVOD & DRTV — 9News / Sunrise) drops in as another .row3 figure
-       once there's a thumbnail and a link. -->
-</section>
-
-<!-- ================= SHORT-FORM (STUB) =================
-     There's no vertical work on the site yet. To switch this on: put clips in
-     assets/shortform/ as reel-01..04.mp4 and delete the `hidden` attribute below.
-     Sources sit in data-src so nothing downloads while the section is off. -->
-<section id="shortform" class="pad hold" hidden>
-  <div class="head tight"><p class="label rv">Short-Form</p></div>
-  <div class="verts">
-    <figure class="rvp"><video data-src="assets/shortform/reel-01.mp4" muted loop playsinline autoplay></video></figure>
-    <figure class="rvp"><video data-src="assets/shortform/reel-02.mp4" muted loop playsinline autoplay></video></figure>
-    <figure class="rvp"><video data-src="assets/shortform/reel-03.mp4" muted loop playsinline autoplay></video></figure>
-    <figure class="rvp"><video data-src="assets/shortform/reel-04.mp4" muted loop playsinline autoplay></video></figure>
+  <div class="learn reveal">
+    <h3>What I learned</h3>
+    <ul>
+      <li><b>The rules were already in the finished work.</b> The 41 deal videos the team had approved held the wording for every cruise line, so the tool writes the way the team already does.</li>
+      <li><b>One wrong clip costs more than the time saved.</b> The Pyramids turning up in a Mediterranean deal is the kind of mistake that stops people trusting a tool, so matching the country is a hard rule.</li>
+      <li><b>Start on the approved path.</b> Engineering review swapped my prototype's outside services for approved connections. Next time I'll build on those from the first day.</li>
+    </ul>
   </div>
 </section>
 
-<!-- ================= STILLS ================= -->
-<section id="stills" class="pad hold">
-  <div class="head tight"><p class="label rv">Stills</p></div>
-  <div class="mosaic">
-    <button class="rvp" data-img="assets/gallery/web/gallery-13.jpg"><img src="assets/gallery/web/gallery-13.jpg" alt="Guests dancing on deck, Explorations by Norwegian" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-01.jpg"><img src="assets/gallery/web/gallery-01.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-02.jpg"><img src="assets/gallery/web/gallery-02.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-03.jpg"><img src="assets/gallery/web/gallery-03.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-14.jpg"><img src="assets/gallery/web/gallery-14.jpg" alt="Regatta alongside the dock at dusk" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-04.jpg"><img src="assets/gallery/web/gallery-04.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-05.jpg"><img src="assets/gallery/web/gallery-05.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-06.jpg"><img src="assets/gallery/web/gallery-06.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-15.jpg"><img src="assets/gallery/web/gallery-15.jpg" alt="A guest waving his hat from the gangway" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-07.jpg"><img src="assets/gallery/web/gallery-07.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-08.jpg"><img src="assets/gallery/web/gallery-08.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-09.jpg"><img src="assets/gallery/web/gallery-09.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-16.jpg"><img src="assets/gallery/web/gallery-16.jpg" alt="The pool deck at sail-away" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-10.jpg"><img src="assets/gallery/web/gallery-10.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-11.jpg"><img src="assets/gallery/web/gallery-11.jpg" alt="Still" loading="lazy"></button>
-    <button class="rvp" data-img="assets/gallery/web/gallery-12.jpg"><img src="assets/gallery/web/gallery-12.jpg" alt="Still" loading="lazy"></button>
+<!-- Ahipara -->
+<section class="wrap section" id="ahipara">
+  <div class="case-head reveal">
+    <div><p class="eyebrow">Ahipara Luxury Travel · My family's company · 2026</p><h2>A luxury travel company, rebuilt online</h2></div>
+    <div><p class="lead">Ahipara designs private journeys through New Zealand for ultra-high-net-worth travellers. This year I rebuilt how the company works online, from the site its guests see to the systems its team runs on. The new site went live at <a href="https://ahipara.com">ahipara.com</a> on 1 November.</p>
+    <ul class="chips"><li>Next.js</li><li>Sanity</li><li>HubSpot</li><li>Claude API</li><li>Vercel</li></ul></div>
+  </div>
+  <figure class="shot reveal"><img src="img/ahi-home.webp" width="1600" height="1000" alt="The Ahipara homepage hero: a helicopter landing on a snowy ridge, with the line Twenty-five years. Not one journey ever repeated." loading="lazy"><figcaption>The homepage. I designed and built the site, its content system and its enquiry flow.</figcaption></figure>
+  <ul class="stats reveal">
+    <li><b>23</b><span>region guides, each one editable by the team</span></li>
+    <li><b>872</b><span>past journeys drawn on the Journey Atlas</span></li>
+    <li><b>155</b><span>fixes from one full-site audit before launch</span></li>
+    <li><b>1,400+</b><span>past journeys loaded into the CRM from the booking system</span></li>
+  </ul>
+  <div class="bento">
+    <div class="bx b-7 reveal">
+      <span class="kicker">The website</span>
+      <h3>Built from nothing, edited by the team</h3>
+      <p>Experiences, 23 region guides, a lodge portfolio, sample journeys and a journal, all editable by the team in Sanity. Structured data and an llms.txt file help search engines and AI assistants describe the company correctly, and the site had two full-site audits before launch.</p>
+      <div class="pic"><img src="img/ahi-experiences.webp" width="1440" height="540" alt="Experience tiles on the homepage: Man O' War, Mackenzie Heli and Rua Moana" loading="lazy"></div>
+    </div>
+    <div class="bx dark b-5 r2 reveal">
+      <span class="kicker">The Journey Atlas</span>
+      <h3>The brand promise, as a map</h3>
+      <p>872 journeys from 2010 to 2024, drawn by where they went, and filterable by season and decade. The company's line is that no journey is ever repeated, so the counter for repeats sits at zero.</p>
+      <div class="pic flush"><img src="img/ahi-atlas.webp" width="900" height="1317" alt="The Journey Atlas: 872 journeys drawn as lines across a dark map of New Zealand, with counters for journeys, gateway cities and repeats" loading="lazy"></div>
+    </div>
+    <div class="bx b-7 reveal">
+      <span class="kicker">Enquiries</span>
+      <h3>Six questions, then a brief and a deal</h3>
+      <p>The enquiry form asks one thing at a time. Each enquiry arrives with a designer brief attached as a PDF, and is set up to land in HubSpot as a deal with the guest's investment level.</p>
+      <div class="pic"><img src="img/ahi-enquiry.webp" width="1440" height="715" alt="Step one of six of the enquiry form: Let's start with your name" loading="lazy"></div>
+    </div>
+    <div class="bx b-12 reveal">
+      <div class="split">
+        <div>
+          <span class="kicker">Photo library and bulk tagging</span>
+          <h3 style="margin-top:12px">Every supplier photo, captioned and sorted</h3>
+          <p style="margin-top:12px">Ahipara's media library is full of photos from the lodges and operators it works with. I wrote a batch job that captions, scores and curates the whole media library, then built a partner library where travel advisors can sign in and download the best of it for their own proposals.</p>
+          <b class="big">1,500+</b><span>photos in the partner library</span>
+        </div>
+        <ol class="steps">
+          <li><b>Caption.</b> Claude writes a title, alt text and description for every tagged photo, and scores how useful it would be in a proposal, from 1 to 10. The team can edit any of it in the Studio.</li>
+          <li><b>De-duplicate.</b> A perceptual hash finds near-identical shots, so the library doesn't show the same view five times.</li>
+          <li><b>Curate.</b> The best 20 for each lodge and operator go into the partner library. The rest are hidden, never deleted, and every run is a dry run with a review sheet until it's approved.</li>
+          <li><b>Share.</b> Advisors request an account, confirm their email and wait for the team to approve them. Only approved accounts can download, and every download is logged.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="bx b-7 r2 reveal">
+      <span class="kicker">Lodge portfolio</span>
+      <h3>A page for every lodge</h3>
+      <p>Each lodge gets its own page in the brand's voice, and the Studio assistant can start a new one from the lodge's own website.</p>
+      <div class="pic"><img src="img/ahi-lodge.webp" width="1600" height="1000" alt="The Blanket Bay lodge page: a stone lodge lit at dusk by a lake, under the heading Blanket Bay, Glenorchy, Queenstown Lakes" loading="lazy"></div>
+    </div>
+    <div class="bx b-5 reveal">
+      <span class="kicker">The content system</span>
+      <h3>An assistant inside the CMS</h3>
+      <p>The team's Ask assistant drafts journal stories, adds a lodge from its web address, and turns a Tourwriter itinerary PDF into a sample journey with personal details stripped. When an editor asks for something the Studio can't do, it emails me a change request.</p>
+    </div>
+    <div class="bx b-5 reveal">
+      <span class="kicker">CRM and proposals</span>
+      <h3>Every journey in one pipeline</h3>
+      <p>An eight-stage Journeys pipeline in HubSpot holds more than 1,400 past journeys from the booking system. Clients see their proposal on a private page, a designer co-pilot turns call notes into a first draft for the designer to edit, and a Monday digest drafts follow-ups that a person sends.</p>
+    </div>
+    <div class="bx b-12 reveal">
+      <span class="kicker">Brand and sales collateral</span>
+      <h3>What the team hands over</h3>
+      <p style="max-width:56em">A 14-page brand and style guide, a trade introduction deck for travel advisors, a quiet-season campaign with a trade briefing for each season, 13 partner kits built from each agency's own journey history, and Journey Books for guests after they travel.</p>
+      <div class="coll">
+        <figure><img src="img/coll-brand.webp" width="600" height="850" alt="Cover of the Ahipara brand and style guide, edition one" loading="lazy"><figcaption>Brand and style guide</figcaption></figure>
+        <figure><img src="img/coll-trade.webp" width="1100" height="619" alt="Cover of the trade introduction deck: snowy peaks and the line Twenty-five years. Not one journey ever repeated." loading="lazy"><figcaption>Trade introduction</figcaption></figure>
+        <figure><img src="img/coll-harvest.webp" width="600" height="387" alt="The Harvest trade briefing: Central Otago in autumn, with a stone homestead among vines" loading="lazy"><figcaption>The Harvest, autumn</figcaption></figure>
+        <figure><img src="img/coll-longnight.webp" width="600" height="387" alt="The Long Night trade briefing: Fiordland and the winter sky, with the Milky Way over a lone figure" loading="lazy"><figcaption>The Long Night, winter</figcaption></figure>
+        <figure><img src="img/coll-journeybook.webp" width="600" height="850" alt="Cover of a sample Journey Book, South Island In Depth, shot from a helicopter cockpit" loading="lazy"><figcaption>Journey Book</figcaption></figure>
+      </div>
+    </div>
+    <div class="bx b-12 reveal">
+      <span class="kicker">The playbook, written for Claude</span>
+      <h3>Ten skills that keep the AI on brand</h3>
+      <p style="max-width:56em">How Ahipara works lives in Claude skills: written instructions Claude loads before a job, so its work follows the company's rules without anyone repeating them.</p>
+      <ul class="skills">
+        <li><b>Brand voice</b>For every word a guest, advisor or journalist will read. One discount or exclamation mark can damage 25 years of positioning, so the rules are specific.</li>
+        <li><b>Brand collateral</b>The fonts, colours and checking loop for every branded document, deck and spreadsheet.</li>
+        <li><b>Journal stories</b>Two stories a month, each written to be found in search and AI answers, with strict format rules.</li>
+        <li><b>Designer co-pilot</b>Turns a designer's call notes into a first-draft proposal: brief, itinerary outline, client copy and supplier briefs. Nothing reaches a client unedited.</li>
+        <li><b>HubSpot CRM</b>The account's API host, pipeline stages and connector quirks, so nobody has to rediscover them.</li>
+        <li><b>Site conventions</b>The rules two full-site audits set, so bugs that were fixed stay fixed.</li>
+        <li><b>Domain move</b>The agreed plan for moving the new site onto ahipara.com.</li>
+        <li><b>Rates</b>Three skills for reading rate sheets, running the rates check and building Tourwriter imports. The website's reading rules are generated from the first.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How it got here</h3><span>March to November 2026</span></div>
+    <ol class="iter">
+      <li><span class="when">March</span><b>The old site, taken apart</b><p>Every page, photo and itinerary pulled out of the old CMS.</p></li>
+      <li><span class="when">May</span><b>A first build</b><p>The new Next.js and Sanity site went up on 7 May.</p></li>
+      <li><span class="when">June</span><b>The client meeting</b><p>Experiences regrouped into categories, with six hero experiences up front.</p></li>
+      <li><span class="when">July</span><b>The build month</b><p>Region guides, the enquiry flow, HubSpot, the Journey Atlas and the lodge portfolio, plus 56 redirects tested before the move.</p></li>
+      <li><span class="when">September</span><b>Lodges, proposals, then an audit</b><p>Lodge pages, private proposal pages and the Studio assistant, then a full audit: security, forms that can't fail silently, structured data and copy.</p></li>
+      <li class="now"><span class="when">November</span><b>Live, then an AI check</b><p>Launched on 1 November. A check of what AI assistants say about Ahipara found the site in good shape and their answers drawn from out-of-date listings elsewhere.</p></li>
+    </ol>
+  </div>
+  <div class="learn reveal">
+    <h3>What I learned</h3>
+    <ul>
+      <li><b>Settle the structure with the people who sell it.</b> The June meeting regrouped every experience. Showing the structure to the team before building pages saves building them twice.</li>
+      <li><b>Test the whole chain with a real enquiry.</b> The form, the email, the CRM record and the analytics can each pass on their own and still fail together, so launch day needs one real enquiry followed all the way through.</li>
+      <li><b>AI visibility is mostly off-site.</b> What assistants say about a company comes from listings and press as much as from its own pages. Fixing the site was the easy half.</li>
+    </ul>
   </div>
 </section>
 
-<!-- ================= AHIPARA ================= -->
-<section id="ahipara" class="pad">
-  <div class="hold">
-    <div class="head"><p class="label rv">Ahipara Luxury Travel</p></div>
-    <h2 class="ah-say rv" data-d="1">Hired to shoot the videos. Ended up building the <em>whole brand.</em></h2>
-    <p class="ah-note rv" data-d="2">Twenty-five years of a luxury travel brand, rebuilt end to end: thirty pages,
-    twenty-three long-form guides, and a founder voice to carry them. One person, concept to published.</p>
-    <div class="ah-bar">
-      <p class="meta rv">Website &middot; Brand &middot; Content</p>
-      <a class="meta rv" data-d="1" href="https://ahipara-luxury-travel.vercel.app/" target="_blank" rel="noopener">Visit the site &nearr;</a>
-    </div>
-    <div class="ah-imgs">
-      <figure class="rvp"><img src="assets/case/cs-home.webp" alt="Ahipara website" loading="lazy"></figure>
-      <figure class="rvp" data-d="1"><img src="assets/case/cs-guide.webp" alt="Ahipara guide" loading="lazy"></figure>
-      <figure class="rvp"><img src="assets/case/cs-atlas.webp" alt="Ahipara Journey Atlas" loading="lazy"></figure>
-      <figure class="rvp" data-d="1"><img src="assets/case/cs-book.webp" alt="Ahipara Journey Book" loading="lazy"></figure>
-    </div>
+<!-- Rates -->
+<section class="wrap section" id="rates">
+  <div class="case-head reveal">
+    <div><p class="eyebrow">Ahipara Luxury Travel · October 2026 to now</p><h2>Ahipara Rates</h2></div>
+    <div><p class="lead">About 280 suppliers send Ahipara their prices as PDFs, spreadsheets and emails, and every one has to be keyed into Tourwriter, the booking system, by hand. This reads the sheets, checks them against what's already loaded, and leaves the decisions to people.</p>
+    <ul class="chips"><li>Next.js</li><li>Postgres</li><li>Claude API</li><li>Resend</li><li>Vercel</li></ul></div>
   </div>
-</section>
-
-<!-- ================= ABOUT ================= -->
-<section id="about" class="pad hold">
-  <div class="head"><p class="label rv">About</p></div>
-  <div class="about">
-    <figure class="rvp"><img src="assets/gallery/web/gallery-08.jpg" alt="On location" loading="lazy"></figure>
+  <figure class="shot reveal"><img src="img/rates-check.webp" width="1600" height="1000" alt="Checking a supplier: three rates that look right with one button to approve them, a price rise of 18.4% flagged, and the original rate sheet open beside the rates" loading="lazy"><figcaption>Checking a supplier: the rates Claude read on the left, the original sheet beside them. Shown with a made-up supplier and prices.</figcaption></figure>
+  <div class="grid2 reveal">
     <div>
-      <blockquote class="rv">I shoot what I can edit, and I edit <em>what the story needs.</em></blockquote>
-      <p class="rv" data-d="1">Videographer and editor at Ignite Travel Group, part of Flight Centre Travel Group.
-      Before that, full creative ownership at Ahipara Luxury Travel. Ideas through to delivery &mdash;
-      camera, cut, motion, colour. Cruise ships, stadiums, broadcast, and a great deal of paid social.</p>
-      <p class="rv" data-d="2">Based on the Gold Coast. Usually somewhere else.</p>
+      <h3>How it works</h3>
+      <ol class="steps">
+        <li><b>Sheets arrive by email.</b> The rates inbox forwards to the site, and staff can upload files too.</li>
+        <li><b>Claude identifies the supplier and reads every rate</b> using Ahipara's written reading rules, and notes the page each price is printed on.</li>
+        <li><b>Each rate is compared with Tourwriter.</b> Rises over 15%, drops, overlaps, new products and odd net-to-gross ratios are flagged in plain words.</li>
+        <li><b>People check each supplier side by side,</b> with the sheet open next to the rates. Only approvers can approve. Clean rows can go in one go; rows with no price, a short gap, a bad date or low confidence go one at a time.</li>
+        <li><b>Approved rates become a Tourwriter import file,</b> checked against Tourwriter's rules. A person uploads it.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>The first full pass</h3>
+      <p>The first full pass ran overnight over the current rate sheets on file. It read sheets for 170 suppliers, matched 5,864 rates against what was in Tourwriter, found 41 likely loading errors, and queued 611 rates that had never been loaded.</p>
+      <p>It started as an n8n workflow, moved into Claude with scheduled runs, and is now a website with email sign-in and roles for staff and approvers.</p>
+      <p class="callout"><b>Ground rules.</b> Nothing is ever sent to suppliers, nothing is written to Tourwriter automatically, nothing is deleted, and a price is never guessed: an unclear one is marked low confidence with the reason. One supplier's contract bars AI tools, so its sheets are never read by one.</p>
+    </div>
+  </div>
+  <ul class="stats reveal">
+    <li><b>170</b><span>suppliers' sheets read in one overnight run</span></li>
+    <li><b>5,864</b><span>rates matched against Tourwriter</span></li>
+    <li><b>41</b><span>likely loading errors found in Tourwriter</span></li>
+    <li><b>611</b><span>missing rates queued for review</span></li>
+  </ul>
+  <figure class="shot reveal" style="margin-top:clamp(40px,4.5vw,64px)"><img src="img/rates-dash.webp" width="1600" height="1000" alt="The rates dashboard: 59% of next season's supplier spend loaded, with tiles for rates to check, rates ready for Tourwriter, sheets received and typical turnaround, and progress by staff member and region" loading="lazy"><figcaption>The dashboard: how much of next season's supplier spend is already loaded, by staff member and region. Sample data.</figcaption></figure>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How it got here</h3><span>From a workflow to a website</span></div>
+    <ol class="iter">
+      <li><span class="when">First</span><b>An n8n workflow</b><p>Built first, then switched off when the work moved into Claude.</p></li>
+      <li><span class="when">13 October</span><b>The Rates Desk</b><p>A Claude artifact with scheduled runs. Its first overnight pass read every current sheet on file, scans included.</p></li>
+      <li><span class="when">15 October</span><b>A real website</b><p>Email intake, sign-in and roles for staff and approvers needed more than an artifact, so it became Next.js, Postgres and Resend on Vercel.</p></li>
+      <li><span class="when">October</span><b>A calmer redesign</b><p>One font and one accent colour, with every status shown as an icon, a word and a colour.</p></li>
+      <li><span class="when">Then</span><b>Fewer decisions</b><p>Rates already in Tourwriter at that price leave the queue on their own, and a check-up runs after every Tourwriter export.</p></li>
+      <li class="now"><span class="when">Now</span><b>Readiness and markups</b><p>A dashboard of next season's readiness, and a check for markups that look like typos.</p></li>
+    </ol>
+  </div>
+  <div class="learn reveal">
+    <h3>What I learned</h3>
+    <ul>
+      <li><b>Keep a person on the last step.</b> Tourwriter's API can't write rates, so a person uploads every import file. That's also the right design: someone signs off every price.</li>
+      <li><b>Fewer decisions beat faster ones.</b> Rates already loaded at the same price, and readings a newer sheet replaces, leave the queue by themselves, so people only see what needs a decision.</li>
+      <li><b>Leave the prototype when the job outgrows it.</b> The artifact proved the reading worked. Sign-in, roles and email intake needed a real site.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Book -->
+<section class="band" id="book">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow">Ahipara Luxury Travel · Draft chapter</p><h2>By Sea and Air</h2></div>
+      <div><p class="lead">Fifteen days for a group of eight, set as seven spreads for Ahipara's coffee-table book. The right-hand column carries a map of New Zealand that grows with each day, and the last spread draws the whole route.</p>
+      <div class="actions" style="margin-top:24px"><a class="btn btn-light" href="book/">Open the book</a></div></div>
+    </div>
+    <figure class="reveal"><a href="book/"><img class="spread" src="img/book-1.webp" width="1600" height="1055" alt="The opening spread of By Sea and Air: islands in the Hauraki Gulf, and a launch leaving a wake beside a route map with days one to four marked" loading="lazy"></a></figure>
+    <div class="spreads reveal">
+      <figure><img src="img/book-2.webp" width="1600" height="1055" alt="Days five to seven: a helicopter at sunrise over Mt Tarawera and Huka Lodge, with the map now reaching Taupō" loading="lazy"><figcaption>Days 5 to 7, the volcanic plateau</figcaption></figure>
+      <figure><img src="img/book-3.webp" width="1600" height="1055" alt="Day eight: a helicopter over an Abel Tasman inlet, with the day's legs drawn from Taupō to Glenorchy" loading="lazy"><figcaption>Day 8, south to the lakes, leg by leg</figcaption></figure>
+      <figure><img src="img/book-4.webp" width="1600" height="1055" alt="The whole route drawn on one map, numbered by day, beside the closing page" loading="lazy"><figcaption>Day 15, the whole route</figcaption></figure>
+    </div>
+    <div class="proof reveal">
+      <figure><img src="img/book-proof-cover.webp" width="835" height="1100" alt="Cover of the Ahipara brand book proof: a tussock ridge above cloud at dawn, framed on deep teal under the word Ahipara" loading="lazy"></figure>
+      <div>
+        <h3>The book it belongs to</h3>
+        <p>By Sea and Air is one chapter of Ahipara's brand book, in the Journeys part. The current proof, draft six, runs to 160 pages at 250 × 330 mm with covers and endpapers.</p>
+        <ol class="parts"><li>The House of Ahipara</li><li>The Regions</li><li>Experiences</li><li>Where You Stay</li><li>Journeys</li><li>In Their Words</li></ol>
+      </div>
+    </div>
+    <div class="journey reveal">
+      <div class="j-head"><h3>How it got here</h3><span>July to December 2026</span></div>
+      <ol class="iter">
+        <li><span class="when">3 July</span><b>The idea</b><p>A coffee-table book for each journey, laid out in code and rendered to print pages.</p></li>
+        <li><span class="when">July</span><b>Journey Books</b><p>A generator for post-trip keepsakes, with South Island In Depth as the worked example.</p></li>
+        <li><span class="when">27 September</span><b>The brand book, draft six</b><p>160 pages in six parts, from the house story to the people who travelled.</p></li>
+        <li><span class="when">Then</span><b>By Sea and Air</b><p>One journey as seven spreads, with a map that adds each day's legs.</p></li>
+        <li class="now"><span class="when">December</span><b>A page-turner that stays sharp</b><p>Rebuilt from a canvas into real pages, so type and photos stay crisp on a phone.</p></li>
+      </ol>
+    </div>
+    <div class="learn reveal">
+      <h3>What I learned</h3>
+      <ul>
+        <li><b>Test on the screen people will use.</b> The first page-turner drew each page on a canvas, and on phones it looked soft and scaled wrong. Real pages with real images stay sharp.</li>
+        <li><b>Let one map carry the journey.</b> Each spread adds that day's legs to the same map, so by the last page the whole route is drawn.</li>
+        <li><b>Build the library once.</b> The captioned photo library made for the website is where the Journey Books get their photos.</li>
+      </ul>
+    </div>
+    <div class="note reveal"><p><b>Journey Books.</b> I also built a generator for post-trip keepsakes: drop in an itinerary and the trip's photos, and it lays out a small book of each day, the operators the guests went with and photos from the company's library.</p><a class="btn btn-dark-outline" href="book/">Turn the pages</a></div>
+  </div>
+</section>
+
+<!-- Asset Collector -->
+<section class="wrap section" id="assets">
+  <div class="case-head reveal">
+    <div><p class="eyebrow">Ignite Travel Group · 2026</p><h2>Asset Collector and partner booklets</h2></div>
+    <div><p class="lead">Every partner gets a booklet showing everything we ran for them. Those used to depend on someone saving a screenshot at the time, and a cruise booklet took about 25 hours to put together.</p>
+    <ul class="chips"><li>Meta</li><li>Dynamics</li><li>SharePoint</li><li>Power BI</li><li>Read-only</li></ul></div>
+  </div>
+  <figure class="shot reveal"><img src="img/asset-collector.webp" width="1600" height="930" alt="The Asset Collector search page with 21,957 items" loading="lazy"><figcaption>The Asset Collector on 2 December 2026, with 21,957 items.</figcaption></figure>
+  <div class="grid2 reveal">
+    <div><h3>Collected from where it ran</h3><p>Collateral is now gathered from where it actually ran: Meta ads, emails and SMS, organic posts, press, the website and YouTube. One set of counting rules reproduces the official figures, and a short brief turns that into an A3 booklet with an editable PowerPoint, plus a web version with a press map and an activity explorer.</p><p>All of it also lands in the Asset Collector, one search over about 22,000 items. Search a campaign or a deal code and you see everywhere it ran. The land team already uses it to find old campaigns. Spend never appears in anything a partner sees, and a check blocks publishing if it would.</p></div>
+    <figure><img src="img/booklet-spread.webp" width="794" height="600" alt="A booklet page showing an Early Bird ad as it ran in the Herald Sun" loading="lazy" style="border-radius:16px;box-shadow:var(--e2)"><figcaption>From a partner booklet: the Early Bird spread as it ran in the Herald Sun on 1 November 2026.</figcaption></figure>
+  </div>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How it got here</h3><span>April to December 2026</span></div>
+    <ol class="iter">
+      <li><span class="when">April</span><b>The starting point</b><p>A process review timed a cruise booklet at about 25 hours of hand work.</p></li>
+      <li><span class="when">First plan</span><b>Screenshots</b><p>Capture every ad as a screenshot. Collecting straight from each platform, read-only, replaced it.</p></li>
+      <li><span class="when">Counting</span><b>Match the official numbers</b><p>One set of rules reproduces all five of last financial year's official booklets, re-checked against seven after every change.</p></li>
+      <li><span class="when">Clean-up</span><b>What the counts turned up</b><p>The counts found sends nobody had reported, and about 2,100 wrongly filed files that were then removed.</p></li>
+      <li><span class="when">Booklet</span><b>From a brief</b><p>An A3 booklet of about 140 pages and an editable PowerPoint. The booklet team's comments went in the same day.</p></li>
+      <li class="now"><span class="when">2 December</span><b>Asset Collector</b><p>One search over 22,000 items and 3,377 deals, with a Report a mistake button on every result.</p></li>
+    </ol>
+  </div>
+  <div class="learn reveal">
+    <h3>What I learned</h3>
+    <ul>
+      <li><b>Collect from the source, not the screen.</b> Data pulled from each platform can be counted and checked again. A screenshot can only be looked at.</li>
+      <li><b>Past results make the best tests.</b> Rebuilding the official booklets after every change catches a broken rule before anyone else sees it.</li>
+      <li><b>Fix feedback the day it arrives.</b> The land team asked for one result per creative, real live dates and a date filter on 2 December, and had them the same day.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Lockups and voice-overs -->
+<section class="wrap section" id="ads">
+  <div class="case-head reveal">
+    <div><p class="eyebrow">Ignite Travel Group · Ad production · 2026</p><h2>Sale lockups and voice-overs</h2></div>
+    <div><p class="lead">Every sale ad needs its title lockup animated and a voice-over read. I worked out how to do both with AI, then wrote the rules and checks that make the results usable in a real edit.</p>
+    <ul class="chips"><li>Higgsfield</li><li>Kling 3.0</li><li>Seedance 2.5</li><li>ElevenLabs v4</li><li>Python</li><li>ffmpeg</li></ul></div>
+  </div>
+  <div class="lk reveal">
+    <figure class="wide"><video muted loop playsinline preload="none" poster="media/lockup-vanuatu_mandala.webp" data-src="media/lockup-vanuatu_mandala.mp4" width="960" height="540" aria-label="Vanuatu Uncovered lockup: a white mandala draws itself, collapses to a point, then a coral brush stroke and the title land"></video><figcaption><b>Vanuatu Uncovered</b> · Mandala, 6 s</figcaption></figure>
+    <figure class="wide"><video muted loop playsinline preload="none" poster="media/lockup-blackfriday_unroll.webp" data-src="media/lockup-blackfriday_unroll.mp4" width="960" height="540" aria-label="Black Friday lockup: ticket-shaped bars unroll one by one, then the script My writes on"></video><figcaption><b>Black Friday</b> · Ticket unroll, 5.7 s</figcaption></figure>
+    <figure><video muted loop playsinline preload="none" poster="media/lockup-bula_wave.webp" data-src="media/lockup-bula_wave.mp4" width="960" height="540" aria-label="Bula Bonus Sale lockup: a cartoon wave sweeps through and leaves the letters behind, then a palm springs up"></video><figcaption><b>Bula Bonus Sale</b> · Wave wash, 6.4 s</figcaption></figure>
+    <figure><video muted loop playsinline preload="none" poster="media/lockup-seasia_brush.webp" data-src="media/lockup-seasia_brush.mp4" width="960" height="540" aria-label="Southeast Asia On Sale lockup: brush letters paint on stroke by stroke, then ON SALE pops in"></video><figcaption><b>Southeast Asia On Sale</b> · Brush, 6.2 s</figcaption></figure>
+    <figure><video muted loop playsinline preload="none" poster="media/lockup-lunar_lanterns.webp" data-src="media/lockup-lunar_lanterns.mp4" width="960" height="540" aria-label="Lunar New Year Sale lockup: red lanterns rise into place, the title types on and a teal bar slides in"></video><figcaption><b>Lunar New Year Sale</b> · Lanterns, 6.5 s</figcaption></figure>
+  </div>
+  <p class="reveal" style="font-size:15px;color:var(--ink3);margin-top:16px">Shown on grey here. The delivered files are transparent, ready to drop over footage.</p>
+  <div class="grid2 reveal">
+    <div>
+      <h3>How a lockup gets animated</h3>
+      <ol class="steps">
+        <li><b>Start and end frames.</b> The approved artwork goes on a green-screen frame at 1920×1080, with a start frame built from the same pieces.</li>
+        <li><b>A timed brief for each take.</b> Every take gets its own motion brief, element by element and second by second, rendered in Kling 3.0 or Seedance 2.5 between the two frames.</li>
+        <li><b>My own keyer.</b> A Python and ffmpeg keyer removes the green and writes ProRes 4444 with alpha. Seedance draws a little large, so its takes are scaled back onto the artwork.</li>
+        <li><b>Land on the real thing.</b> Each take dissolves onto the approved PNG as it settles and holds for about 2.5 seconds, so the last frame is the real artwork, T&amp;Cs included.</li>
+      </ol>
+    </div>
+    <dl class="facts">
+      <div><dt>Takes</dt><dd>22 finished and transparent, across five lockups</dd></div>
+      <div><dt>Delivered as</dt><dd>ProRes 4444 with alpha at 1080p for Resolve, plus a preview to scrub</dd></div>
+      <div><dt>Campaigns</dt><dd>Vanuatu Uncovered, Black Friday, and the Bula Bonus, Southeast Asia and Lunar New Year sales</dd></div>
+      <div><dt>Known limit</dt><dd>The AI draws the lettering mid-move, so small print is soft until the dissolve. That's why every take ends on the real file.</dd></div>
+    </dl>
+  </div>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How the lockups got here</h3><span>October to December 2026</span></div>
+    <ol class="iter">
+      <li><span class="when">26 October</span><b>A split-flap board</b><p>The first test. Nothing came out transparent yet, so the motion was transferred from a reference video.</p></li>
+      <li><span class="when">2 November</span><b>Vanuatu Uncovered</b><p>The first transparent takes, eleven of them, cut out with my own keyer.</p></li>
+      <li><span class="when">19 November</span><b>Black Friday</b><p>Takes that drew slightly large were scaled back onto the artwork, and sources compressed to get under a 150&nbsp;MB upload limit.</p></li>
+      <li class="now"><span class="when">10 December</span><b>A batch run</b><p>Takes for the next sales, planned around a daily limit that counts generations, not credits.</p></li>
+    </ol>
+  </div>
+
+  <div class="reveal" id="voice" style="margin-top:clamp(56px,7vw,96px)">
+    <h3 class="h3big">Voice-overs with an Australian accent</h3>
+    <p class="lead" style="max-width:40em;margin:16px 0 0">Ad reads across Ignite's travel brands. No ready-made AI voice was Australian, so most of the work was in finding one, then writing scripts the way the voice needs to read them.</p>
+  </div>
+  <div class="grid2 reveal" style="margin-top:clamp(28px,3vw,40px)">
+    <div>
+      <ol class="steps">
+        <li><b>Test every voice.</b> None of Higgsfield's 106 preset voices is Australian. An accent detector, checked first against reads we'd already approved, scored all of them, and ElevenLabs v4 could be steered into the accent with a tag.</li>
+        <li><b>Start from clean audio.</b> The old cloned voice sounded scratchy because it was cloned from 24 kHz, 64 kbps audio. Cloning a generated read only copies the copy, so the new voice is a preset.</li>
+        <li><b>Fix local words.</b> Words like Bula, bure and faré get their own takes, checked with formant analysis, then by ear.</li>
+        <li><b>Fit the spot.</b> A 30-second cut tightens the pauses and speeds the read up without changing the voice. Every take is transcribed back and checked word for word against the script.</li>
+        <li><b>Master to broadcast spec.</b> −16 LUFS, −1 dBTP, 48 kHz, 24-bit WAV.</li>
+      </ol>
+      <p style="font-size:17px;margin-top:20px">When a brand already had a voice, I found it again by transcribing old ads and matching speaker embeddings, so new reads match the old ones.</p>
+    </div>
+    <div>
+      <div class="player">
+        <span class="kicker">Vanuatu Uncovered · 30-second read</span>
+        <audio controls preload="none" src="media/vo-vanuatu-30s.mp3"></audio>
+        <p>Cut from 44 seconds to fit 30: pauses tightened, the read sped up 12%, and a few phrases trimmed.</p>
+      </div>
+      <table class="vo-rules">
+        <thead><tr><th>On the page</th><th>In the script</th></tr></thead>
+        <tbody>
+          <tr><td>mycruises.com.au</td><td>My Cruises dot com dot A U</td></tr>
+          <tr><td>T&amp;Cs apply</td><td>A pause, then T's and C's apply</td></tr>
+          <tr><td>$500</td><td>five hundred dollars</td></tr>
+          <tr><td>Bonus Onboard Value</td><td>bonus onboard value, because capitals made her stumble</td></tr>
+          <tr><td>staterooms</td><td>state rooms</td></tr>
+          <tr><td>CLIA</td><td>said "clea", like clear</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How the voice got here</h3><span>Across Ignite's brands</span></div>
+    <ol class="iter">
+      <li><span class="when">First</span><b>A cloned voice</b><p>The My Fiji voice, cloned from a generated read. It sounded scratchy.</p></li>
+      <li><span class="when">Search</span><b>106 voices, scored</b><p>The accent detector's top score wasn't the voice that sounded right. I chose Tamsin by ear and steer her accent with a tag.</p></li>
+      <li><span class="when">Scripts</span><b>Written for the voice</b><p>Web addresses spelled out, prices in words, and a pause before the T's and C's.</p></li>
+      <li class="now"><span class="when">Now</span><b>Matching old voices</b><p>Speaker embeddings from a brand's old ads find the voice it used before, so new reads match the old ones.</p></li>
+    </ol>
+  </div>
+  <div class="learn reveal">
+    <h3>What I learned</h3>
+    <ul>
+      <li><b>Start with the voice a brand already has.</b> A new stock voice sounded wrong on My Touring, because its earlier videos used a male voice. Now I look for the old voice first.</li>
+      <li><b>Let the detector shortlist and the ear decide.</b> Scores narrowed 106 voices to a few. The highest score wasn't the voice I picked.</li>
+      <li><b>Plan around the limits first.</b> Upload caps and daily generation counts shape a batch as much as the creative does.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Compass Guides -->
+<section class="wrap section" id="compass">
+  <div class="case-head reveal">
+    <div><p class="eyebrow">Explorations by Norwegian · August 2026</p><h2>Compass Guides</h2></div>
+    <div><p class="lead">An 80-second animated film for the TVs on board Regatta, made in Higgsfield over three days. It loops, so the first scene has to make sense on its own.</p>
+    <ul class="chips"><li>Higgsfield</li><li>Generative video</li><li>ffmpeg</li><li>DaVinci Resolve</li></ul></div>
+  </div>
+  <figure class="shot reveal"><video controls preload="none" playsinline poster="media/cg-poster.webp" src="media/compass-film.mp4" width="960" height="540" aria-label="Compass Guides: the 80-second animated film, with the captain's voice-over"></video><figcaption>The final cut: 80 seconds, with the captain's voice-over and music. Press play for sound.</figcaption></figure>
+  <div class="cg-frames reveal">
+    <figure><img src="media/cg-ship.webp" width="800" height="450" alt="The ship gliding through flat navy waves" loading="lazy"></figure>
+    <figure><img src="media/cg-chart.webp" width="800" height="450" alt="A hand moving a gold pin along a dotted route on a chart" loading="lazy"></figure>
+    <figure><img src="media/cg-kayak.webp" width="800" height="450" alt="The captain kayaking on a calm bay ashore" loading="lazy"></figure>
+    <figure><img src="media/cg-piano.webp" width="800" height="450" alt="The captain's hands playing the piano in the evening lounge" loading="lazy"></figure>
+  </div>
+  <div class="grid2 reveal">
+    <div>
+      <p>It's a wayfinding film: where the Compass Desk is (Deck 4, next to Guest Services), where to find the Future Cruise Desk on Deck 5, and why you'd go. Regatta's real interiors are dark mahogany and brass, so I warmed the rooms past the brand palette until they looked like the ship.</p>
+      <dl class="facts" style="margin:24px 0">
+        <div><dt>Length</dt><dd>80 seconds, on a loop</dd></div>
+        <div><dt>Versions</dt><dd>Nine, over three days</dd></div>
+        <div><dt>Plays on</dt><dd>The TVs on board Regatta</dd></div>
+      </dl>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><b>Lock the look.</b> A style key and reference plates for the captain, the ship and each room, approved before anything moves.</li>
+        <li><b>Generate in blocks.</b> Each scene is its own block of about ten seconds in Higgsfield, made and fixed on its own.</li>
+        <li><b>Voice.</b> Every take had to land between 8.6 and 10 seconds to fit its block.</li>
+        <li><b>Mix in ffmpeg.</b> Effects duck under the voice, and every join gets a short fade.</li>
+        <li><b>Finish.</b> A separate upscale pass, because the model ignores its 1080p setting.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="reveal" style="margin-top:clamp(48px,5.5vw,80px)">
+    <h3>From photoreal to the final look</h3>
+    <div class="passes">
+      <figure><img src="media/cg-style-real.webp" width="800" height="450" alt="The photoreal test: a generated host in a navy blazer in a wood-panelled room" loading="lazy"><figcaption><b>1 · Photoreal.</b> A generated host and 33 B-roll clips. Dropped, because a photoreal film has to match the real ship exactly.</figcaption></figure>
+      <figure><img src="media/cg-style-collage.webp" width="800" height="450" alt="The editorial collage test: a halftone cut-out of a reception desk on cream paper, with a gold disc, a deck plan and a taped photo" loading="lazy"><figcaption><b>2 · Editorial collage.</b> Halftone photo cut-outs on cream paper. Still too photographic.</figcaption></figure>
+      <figure><img src="media/cg-rec1.webp" width="800" height="452" alt="The first pastel pass: a reception with a cream desk and a gold lamp" loading="lazy"><figcaption><b>3 · Pastel flat 2D.</b> The style we kept. The first full cut ran 100 seconds.</figcaption></figure>
+      <figure><img src="media/cg-rec2.webp" width="800" height="452" alt="A cool navy and white reception in the brand palette" loading="lazy"><figcaption><b>4 · Brand navy and gold.</b> On brand, but too cold for the ship.</figcaption></figure>
+      <figure><img src="media/cg-rec3.webp" width="800" height="452" alt="The reception warmed to mahogany panelling, brass lamps and a marble floor" loading="lazy"><figcaption><b>5 · Mahogany and brass.</b> Warmed to Regatta's real interiors.</figcaption></figure>
+      <figure><img src="media/cg-rec4.webp" width="800" height="452" alt="The final mahogany reception with the gold compass emblem engraved in the desk" loading="lazy"><figcaption><b>6 · Final.</b> The compass emblem engraved in the desk.</figcaption></figure>
+    </div>
+  </div>
+  <div class="journey reveal">
+    <div class="j-head"><h3>Nine versions in three days</h3><span>August 2026</span></div>
+    <ol class="iter">
+      <li><span class="when">v1</span><b>100 seconds</b><p>The first full cut in pastel flat 2D: ten blocks, with the captain's voice.</p></li>
+      <li><span class="when">v2</span><b>On brand, then warmer</b><p>The brand's navy and gold, then warmed until the rooms looked like the ship.</p></li>
+      <li><span class="when">v3</span><b>60 seconds</b><p>Cut down to a minute.</p></li>
+      <li><span class="when">v4 to v6</span><b>Notes, then detail</b><p>The captain redesigned, the real pocket compass, moments ashore, the true insignia, and the emblem engraved in the desk.</p></li>
+      <li><span class="when">v7 and v8</span><b>Sound</b><p>A music bed and a bell sting, then effects, with fades to stop clicks at the joins.</p></li>
+      <li class="now"><span class="when">v9</span><b>80 seconds, final</b><p>The piano lounge, the Deck 4 card and one continuous final shot.</p></li>
+    </ol>
+  </div>
+  <div class="learn reveal">
+    <h3>What I learned</h3>
+    <ul class="l4">
+      <li><b>Photoreal has to be accurate.</b> Guests watch it standing inside the real ship, so every wrong detail shows. Illustration could match the ship's colours and layout without promising every detail.</li>
+      <li><b>Nothing should arrive mid-shot.</b> A fork appeared on a plate and a glass floated down out of nowhere, so everything in a shot is placed and settled from frame one.</li>
+      <li><b>Don't animate the logo.</b> The emblem grew spikes whenever it moved, so it appears fully formed from the first frame.</li>
+      <li><b>Check every block before the mix.</b> Some blocks came back with no audio track, and jumps in level between blocks clicked. A check on every file and a short fade at every join fixed both.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Regatta -->
+<section class="wrap section" id="regatta">
+  <div class="case-head reveal">
+    <div><p class="eyebrow">Explorations by Norwegian · August 2026</p><h2>Eight days on Regatta</h2></div>
+    <p class="lead">Filming for the brand's launch, with a toolkit I built before I boarded: a 90-day plan of 50 pieces, five scripted flagship videos, and one list of shot codes shared by the scripts, my logger and the edit.</p>
+  </div>
+  <div class="grid2 reveal" style="margin-top:0">
+    <div><p>On board I logged shots on my phone in an offline page that exports CSV. Each night a batch job transcribed the day's interviews with Whisper, and a Resolve script matched each log entry to its clip by camera and file time to build rough cuts. That only works if every camera's clock matches the phone, so the clocks were re-synced at each time zone change.</p><p>Afterwards I pulled 85 stills from the drone footage. Image upscalers smudged them, so I packed the frames into a video, ran it through a video upscaler and took the middle frame of each hold. Each still was checked against its original.</p></div>
+    <dl class="facts">
+      <div><dt>On board</dt><dd>8 days, August 2026</dd></div>
+      <div><dt>Cameras</dt><dd>Sony A7 IV, DJI Osmo Pocket 3, a Fuji for candids</dd></div>
+      <div><dt>Stills</dt><dd>85 from the drone footage, at 4K, in sharp and clean sets</dd></div>
+      <div><dt>Masters</dt><dd>1.75 hours, split into chapters for the DAM and checked byte for byte</dd></div>
+    </dl>
+  </div>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How the stills got here</h3><span>85 stills from the drone footage</span></div>
+    <ol class="iter">
+      <li><span class="when">Try 1</span><b>Unsharp mask</b><p>Sharper, but it looked like a filter.</p></li>
+      <li><span class="when">Try 2</span><b>An image upscaler</b><p>It smudged the detail it was meant to bring back.</p></li>
+      <li><span class="when">Try 3</span><b>A video upscaler</b><p>Each frame held for a moment in a short clip, upscaled to 4K, and the middle frame of each hold kept.</p></li>
+      <li><span class="when">Checks</span><b>Thresholds, then a second pass</b><p>Every still compared with its original. Frames that failed the check were finished in Topaz.</p></li>
+      <li class="now"><span class="when">People</span><b>All or nothing</b><p>Turning people away from camera looked strange, so anyone with an identifiable face is removed completely and nobody else is touched.</p></li>
+    </ol>
+  </div>
+  <div class="learn reveal">
+    <h3>What I learned</h3>
+    <ul>
+      <li><b>The best model can be the wrong kind of tool.</b> The strongest upscaler on hand was built for video, so each still went in as a short hold and came out as its middle frame.</li>
+      <li><b>Edits to people are all or nothing.</b> A face turned away looks wrong. A person removed cleanly doesn't get noticed.</li>
+      <li><b>Keep every clock in sync.</b> Rough cuts are matched to the log by time, so the cameras were re-synced at each time-zone change.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- After hours -->
+<section class="wrap section" id="lab">
+  <div class="sec-head reveal">
+    <div><p class="eyebrow">After hours</p><h2>Things I built for myself and the office</h2></div>
+    <p class="lead">Two of them run on my own Vercel account. Screens are shown with sample data and made-up names.</p>
+  </div>
+  <div class="lab">
+    <article class="card feature reveal" id="morning"><div class="pic"><img src="img/mb-board.webp" width="1600" height="900" alt="Morning Board at 6:40 am: the time, the weather, what's next, a row of today's plans, and an ink drawing of the coast with a handwritten surf note" loading="lazy"></div><div class="body"><span class="org">Personal · Since October 2026</span><h3>Morning Board</h3><p>The TV in my bedroom wakes slowly like a sunrise alarm, then shows the day. Along the bottom is an ink drawing of my stretch of coast, drawn live: the sun and moon where they really are, the tide, the swell and the wind. The board writes notes in the margin when two things line up, like a clean surf window before my first meeting.</p><p>It has its own connector, so I can ask Claude from my phone to change it. Commands reach the TV through the cloud in about 30 seconds, and calendar entries sync to my Obsidian vault.</p><ul class="can" aria-label="What Claude can do on the board"><li>Add an event</li><li>Add a to-do</li><li>Capture a note</li><li>Write the morning front page</li><li>Open an app on the TV</li></ul></div></article>
+    <article class="card reveal" id="shout"><div class="pic"><img src="img/fts-lobby.webp" width="1600" height="900" alt="First to Shout's big screen before a game, with a join code, a QR code and seven players" loading="lazy"></div><div class="body"><span class="org">For the office · <a href="https://cruisetrivia.io">cruisetrivia.io</a></span><h3>First to Shout</h3><p>Live trivia for the office. One screen runs the game, everyone joins on their phone with a code, and the first person to type the right answer takes the question. The marking forgives typos, accents and plurals, but never a different real answer. Five looks, picked in Setup.</p></div></article>
+    <article class="card phones reveal" id="magpie"><div class="pic"><img src="img/magpie-card-1.webp" width="480" height="1039" alt="A Magpie card from a business book" loading="lazy"><img src="img/magpie-card-2.webp" width="480" height="1039" alt="A Magpie card on the hedgehog's dilemma" loading="lazy"><img src="img/magpie-trivia.webp" width="480" height="1039" alt="Magpie trivia after a correct answer, rating up 15" loading="lazy"></div><div class="body"><span class="org">Personal · November 2026</span><h3>Magpie</h3><p>Something better to scroll than the news: one card per swipe from a library of about 1,000 ideas. Trivia only asks about cards I've already seen, and my rating moves with the Elo formula chess sites use, so harder questions are worth more.</p></div></article>
+  </div>
+  <div class="gal-bar reveal"><p>More screens, with sample data</p><div class="gal-nav"><button class="icon-btn" type="button" data-dir="-1" aria-label="Scroll back"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button><button class="icon-btn" type="button" data-dir="1" aria-label="Scroll on"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></button></div></div>
+  <div class="gallery" aria-label="More screens from the after-hours projects" tabindex="0">
+    <figure><img src="img/mb-evening.webp" width="960" height="540" alt="Morning Board at 7:40 pm, showing tonight and tomorrow" loading="lazy"><figcaption>Morning Board at 7:40 pm</figcaption></figure>
+    <figure><img src="img/mb-night.webp" width="960" height="540" alt="Morning Board at 10:50 pm: a dim clock and the moon" loading="lazy"><figcaption>10:50 pm: the clock and the moon</figcaption></figure>
+    <figure><img src="img/fts-phone-q.webp" width="480" height="1039" alt="First to Shout on a phone during a question" loading="lazy"><figcaption>A question on a phone</figcaption></figure>
+    <figure><img src="img/fts-phone-win.webp" width="480" height="1039" alt="First to Shout on a phone after answering first" loading="lazy"><figcaption>First to shout it</figcaption></figure>
+    <figure><img src="img/fts-look-comic.webp" width="640" height="360" alt="The answer reveal in the Comic pop look" loading="lazy"><figcaption>Comic pop</figcaption></figure>
+    <figure><img src="img/fts-look-clean.webp" width="640" height="360" alt="The answer reveal in the Clean look" loading="lazy"><figcaption>Clean</figcaption></figure>
+    <figure><img src="img/fts-look-show.webp" width="640" height="360" alt="The answer reveal in the Game show look" loading="lazy"><figcaption>Game show</figcaption></figure>
+    <figure><img src="img/fts-look-riso.webp" width="640" height="360" alt="The answer reveal in the Riso print look" loading="lazy"><figcaption>Riso print</figcaption></figure>
+    <figure><img src="img/fts-look-dive.webp" width="640" height="360" alt="The answer reveal in the Pixel dive look, where points are metres" loading="lazy"><figcaption>Pixel dive: points are metres</figcaption></figure>
+  </div>
+  <div class="journey reveal">
+    <div class="j-head"><h3>How they got here</h3><span>October to December 2026</span></div>
+    <div class="trio">
+      <div class="mini">
+        <h4>Morning Board</h4>
+        <ol class="iter v">
+          <li><span class="when">October</span><b>A TV dashboard</b><p>The first version was a dashboard of the day.</p></li>
+          <li><span class="when">Redesign</span><b>Like an e-reader</b><p>Rebuilt in an e-reader style, with notes written in the margin.</p></li>
+          <li><span class="when">Hosted</span><b>Live data</b><p>Weather, calendar, webcams, time-of-day modes, a phone companion, and pixel drift so nothing burns in.</p></li>
+          <li class="now"><span class="when">Now</span><b>Its own connector</b><p>Claude can change the board and run the TV, and the calendar syncs to Obsidian.</p></li>
+        </ol>
+        <p class="lesson"><b>What I learned.</b> A screen that's on for hours has to be calm to glance at, and it has to keep shifting a few pixels so nothing burns in.</p>
+      </div>
+      <div class="mini">
+        <h4>First to Shout</h4>
+        <ol class="iter v">
+          <li><span class="when">6 November</span><b>A game for home</b><p>One HTML file for three players, with read-aloud questions and flag and country-shape rounds.</p></li>
+          <li><span class="when">Fix</span><b>Better questions</b><p>AI questions rambled, so each one gets a cleaning pass, a stronger model writes them, and there's a Bad question button.</p></li>
+          <li><span class="when">Office</span><b>Live on cruisetrivia.io</b><p>One big screen, and everyone joins on their phone with a code. A cleaner look was tried, then Comic pop came back.</p></li>
+          <li class="now"><span class="when">Now</span><b>A league and solo play</b><p>Results post to Teams, and solo games sign in with an emailed code.</p></li>
+        </ol>
+        <p class="lesson"><b>What I learned.</b> Generated questions will slip through, so the people playing need a one-tap way to flag a bad one.</p>
+      </div>
+      <div class="mini">
+        <h4>Magpie</h4>
+        <ol class="iter v">
+          <li><span class="when">Start</span><b>107 cards</b><p>A starter set and an AI feed.</p></li>
+          <li><span class="when">Scale</span><b>1,000, not 10,000</b><p>I chose a library small enough to check every card.</p></li>
+          <li><span class="when">Check</span><b>Four fact-checkers</b><p>900 new cards, checked by a team of four fact-checking agents.</p></li>
+          <li class="now"><span class="when">Now</span><b>Trivia and top-ups</b><p>Elo-rated trivia, and about 25 new cards a week added straight to the database, with no republish.</p></li>
+        </ol>
+        <p class="lesson"><b>What I learned.</b> A thousand cards I can check are worth more than ten thousand I can't.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
-<section id="contact" class="pad hold">
-  <a class="mail rv" href="mailto:louisjefferson607@gmail.com">louisjefferson607@gmail.com</a>
-  <div class="foot">
-    <p class="meta">&copy; 2026 Louis Jefferson</p>
-    <div class="grp2">
-      <a class="meta" href="tel:+61489309978">+61 489 309 978</a>
-      <a class="meta" href="https://www.linkedin.com/in/louis-jefferson-51815b218/" target="_blank" rel="noopener">LinkedIn</a>
-      <!-- Instagram / Vimeo go here once there are URLs. -->
-      <a class="meta" href="#top">Top</a>
-    </div>
+<!-- More -->
+<section class="wrap section" id="more">
+  <div class="sec-head reveal">
+    <div><p class="eyebrow">Also in 2026</p><h2>Smaller builds</h2></div>
+    <p class="lead">Campaign entries, brand systems, converters and coaching, mostly for Ignite Travel Group.</p>
+  </div>
+  <div class="more">
+    <div class="bx b-img reveal"><span class="kicker">My Cruises</span><h3>Australasia's #1 Cruise Fan</h3><p>Our entry for Campaign of the Year in CLIA Cruise Month 2026. I gathered the whole October campaign from every channel and built the entry as a website, a review deck and an editable PowerPoint. The 9,558 competition entries came straight out of Dynamics.</p><div class="pic"><img src="img/clia-entry.webp" width="1000" height="563" alt="The CLIA Cruise Month entry website" loading="lazy"></div></div>
+    <div class="bx b-img reveal"><span class="kicker">Explorations by Norwegian</span><h3>Explorations brand guide</h3><p>Built in Getty Media Manager from the design system and published on 2 December 2026. <a href="https://brandguides.dam.gettyimages.com/explorations-by-norwegian-brand-guidelines">Open it</a>.</p><div class="pic"><img src="img/brand-guide.webp" width="1200" height="600" alt="The Explorations by Norwegian brand guide" loading="lazy"></div></div>
+    <div class="bx reveal"><h3>Getty video library</h3><p>More than 1,700 videos and images cut, checked and tagged into the company's DAM, for a fifth or less of what it costs to do by hand.</p><span class="meta">Ignite Travel Group</span></div>
+    <div class="bx reveal"><h3>Editable PowerPoint and Word</h3><p>Converters that turn anything laid out as a web page into a PowerPoint or Word file with real text boxes, so the team can edit what the tools make.</p><span class="meta">Ignite Travel Group</span></div>
+    <div class="bx reveal"><h3>Fusion, scripted</h3><p>A Lua script that builds an animated cruise banner in Fusion, cycling seven inclusions across every aspect ratio, and the animated duck-captain lockup for the #LOVECRUISE campaign.</p><span class="meta">Ignite Travel Group</span></div>
+    <div class="bx reveal"><h3>Designers' own generators</h3><p>I coached designers through building their own: Facebook statics went from 15 minutes to 3, and email GIF headers from 15 to 5.</p><span class="meta">Ignite Travel Group</span></div>
+    <div class="bx reveal"><h3>Regatta in 3D</h3><p>A model of the ship you can click into, with photos I shot on board.</p><span class="meta">Explorations by Norwegian</span></div>
   </div>
 </section>
 
+<!-- Films -->
+<section class="wrap section" id="films">
+  <div class="sec-head reveal">
+    <div><p class="eyebrow">Films</p><h2>I still make the films</h2></div>
+    <p class="lead">Explorations films on the My Cruises YouTube channel. View counts from December 2026. More of my film work, stills and clients are at <a href="https://louisjefferson.com/video/">louisjefferson.com/video</a>.</p>
+  </div>
+  <div class="films">
+    <a class="film reveal" href="https://www.youtube.com/watch?v=3rHXc1qwLeE"><div class="pic"><img src="img/yt-fly-free.webp" width="800" height="450" alt="" loading="lazy"></div><b>Fly FREE to your exploration cruise</b><span>October 2026 · 267k views</span></a>
+    <a class="film reveal" href="https://www.youtube.com/watch?v=k2KPzq5xba8"><div class="pic"><img src="img/yt-japan-alaska.webp" width="800" height="450" alt="" loading="lazy"></div><b>Fly Free Japan to Alaska Glacier Exploration</b><span>October 2026 · 194k views</span></a>
+    <a class="film reveal" href="https://www.youtube.com/watch?v=8EeMWJBA3rs"><div class="pic"><img src="img/yt-world-journey.webp" width="800" height="450" alt="" loading="lazy"></div><b>Year-Round 371-Day World Journey</b><span>October 2024 · 134k views</span></a>
+    <a class="film reveal" href="https://www.youtube.com/watch?v=QgXjIGXngNA"><div class="pic"><img src="img/yt-inner-explorer.webp" width="800" height="450" alt="" loading="lazy"></div><b>Awaken Your Inner Explorer</b><span>May 2026 · 98k views</span></a>
+  </div>
+</section>
+
+<!-- About -->
+<section class="wrap section" id="about">
+  <div class="about">
+    <div class="reveal">
+      <p class="eyebrow">About</p>
+      <h2>Videographer first, now building</h2>
+      <div class="prose" style="margin-top:28px">
+        <p>I've made films for Ahipara Luxury Travel, my family's business, for years: helicopter flights, buggies, rafting and expeditions around New Zealand. I studied a Bachelor of Design Innovation, majoring in Media Design, with creative coding papers along the way. In February 2025 I joined Ignite Travel Group as a videographer.</p>
+        <p>In 2026 I started building with Claude, mostly after hours at first. My rule is that a tool isn't finished until someone else can run it, so each one ships with a handover guide and a named owner, and the time it saves is measured against how long the job took before.</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <dl class="facts">
+        <div><dt>Study</dt><dd>Bachelor of Design Innovation, Media Design major, Victoria University of Wellington</dd></div>
+        <div><dt>Ignite Travel Group</dt><dd>Videographer, February 2025 to now</dd></div>
+        <div><dt>Ahipara Luxury Travel</dt><dd>Films, website and systems, family business</dd></div>
+        <div><dt>Film</dt><dd>DaVinci Resolve with Fusion, scripting in Lua and Python, Higgsfield</dd></div>
+        <div><dt>Build</dt><dd>Claude Code, TypeScript, Node, Next.js on Vercel, Postgres, ffmpeg, WebGL</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="contact reveal" id="contact">
+    <div><h2>Let's talk</h2><p>Email me at <a href="mailto:louisjefferson607@gmail.com">louisjefferson607@gmail.com</a> or find me on LinkedIn. My film work is at <a href="https://louisjefferson.com/video/">louisjefferson.com/video</a>.</p></div>
+    <div class="actions"><a class="btn btn-filled" href="mailto:louisjefferson607@gmail.com">Email me</a><a class="btn btn-outline" href="https://www.linkedin.com/in/louis-jefferson-51815b218/">LinkedIn</a></div>
+  </div>
+</section>
 </main>
 
-<div id="modal" role="dialog" aria-modal="true" aria-label="Media viewer">
-  <div id="bd"></div>
-  <button id="x" type="button">Close</button>
-  <div class="box" id="box"></div>
-</div>
+<footer class="site">
+  <div class="wrap"><span>Louis Jefferson · Gold Coast, Australia</span><span>Screens of internal tools are shown with sample data where the real data is private.</span></div>
+</footer>
 
 <script>
 (function(){
-  'use strict';
-  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var bar=document.querySelector('.appbar');
+  function onScroll(){bar.classList.toggle('scrolled',window.scrollY>8)}
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
 
-  /* clients: clone the authored group for a seamless -50% loop */
-  var track = document.getElementById('track');
-  if(track){ var g = track.firstElementChild; for(var i=0;i<3;i++) track.appendChild(g.cloneNode(true)); }
+  var menu=document.getElementById('menu'),nav=document.getElementById('nav');
+  menu.addEventListener('click',function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o?'true':'false')});
+  nav.addEventListener('click',function(e){if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}});
 
-  /* nav state + parallax inside the full-bleed shots */
-  var nav = document.getElementById('nav'),
-      links = [].slice.call(document.querySelectorAll('#nav ul a')),
-      secs = [].slice.call(document.querySelectorAll('main section[id]:not([hidden])')),
-      pics = [].slice.call(document.querySelectorAll('.film.bleed .shot')),
-      tick = false;
+  var els=[].slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    els.forEach(function(el){io.observe(el)});
+    var links={};[].forEach.call(nav.querySelectorAll('a'),function(a){links[a.getAttribute('href').slice(1)]=a});
+    var map={work:'work',deal:'work',rates:'ahipara',ahipara:'ahipara',book:'book',assets:'work',ads:'ads',compass:'work',regatta:'work',lab:'lab',more:'lab',films:'films',about:'about'};
+    var so=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var k=map[en.target.id];for(var id in links)links[id].classList.toggle('on',id===k)}})},{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)so.observe(el)});
+  } else els.forEach(function(el){el.classList.add('in')});
 
-  function frame(){
-    tick = false;
-    var y = pageYOffset, vh = innerHeight;
-    nav.classList.toggle('stuck', y > 40);
-
-    if(!RM){
-      for(var i=0;i<pics.length;i++){
-        var r = pics[i].getBoundingClientRect();
-        if(r.bottom < -200 || r.top > vh + 200) continue;
-        var p = (r.top + r.height / 2 - vh / 2) / vh;   /* -1 .. 1 */
-        pics[i].firstElementChild.style.transform = 'translateY(' + (p * 1.7).toFixed(2) + '%)';
-        pics[i].style.setProperty('--p', p.toFixed(3));
-      }
-    }
-
-    sweep();
-
-    var cur = null, mid = y + vh * 0.42;
-    for(var j=0;j<secs.length;j++){ if(secs[j].offsetTop <= mid) cur = secs[j]; }
-    for(var k=0;k<links.length;k++){
-      links[k].classList.toggle('cur', !!cur && links[k].getAttribute('href') === '#' + cur.id);
-    }
-  }
-  addEventListener('scroll', function(){ if(!tick){ tick = true; requestAnimationFrame(frame); } }, {passive:true});
-  addEventListener('resize', frame, {passive:true});
-  frame();
-
-  /* reveals: IntersectionObserver, backed by a scroll-driven sweep.
-     A page that hides its own pictures is unforgivable, so there are two ways in. */
-  var rev = [].slice.call(document.querySelectorAll('.rv,.rvp'));
-  function sweep(){
-    if(!rev || !rev.length) return;
-    var vh = innerHeight;
-    rev = rev.filter(function(e){
-      if(e.getBoundingClientRect().top < vh * 0.94){ e.classList.add('in'); return false; }
-      return true;
-    });
-  }
-  if(RM || !('IntersectionObserver' in window)){
-    rev.forEach(function(e){ e.classList.add('in'); });
-    rev = [];
-  } else {
-    var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {rootMargin:'0px 0px -6% 0px', threshold:0});
-    rev.forEach(function(e){ io.observe(e); });
-    addEventListener('load', sweep);
-    setTimeout(sweep, 400);
+  var vids=[].slice.call(document.querySelectorAll('.lk video'));
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var load=function(v){if(!v.getAttribute('src')){v.muted=true;v.setAttribute('src',v.getAttribute('data-src'))}};
+  if(still||!('IntersectionObserver' in window)){vids.forEach(function(v){v.controls=true;v.preload='metadata';load(v)})}
+  else{
+    var vio=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.isIntersecting){load(v);var pr=v.play();if(pr&&pr.catch)pr.catch(function(){v.controls=true})}else if(!v.paused){v.pause()}})},{threshold:.35});
+    vids.forEach(function(v){vio.observe(v)});
   }
 
-  /* cursor disc — the only play affordance on the page */
-  var cur = document.getElementById('cur');
-  if(FINE && !RM){
-    var cx = 0, cy = 0, tx = 0, ty = 0, sc = 0, raf = null, want = 0;
-    function glide(){
-      cx += (tx - cx) * .17; cy += (ty - cy) * .17; sc += (want - sc) * .18;
-      cur.style.transform = 'translate(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px) scale(' + sc.toFixed(3) + ')';
-      if(Math.abs(tx - cx) > .4 || Math.abs(ty - cy) > .4 || Math.abs(want - sc) > .004){
-        raf = requestAnimationFrame(glide);
-      } else { raf = null; }
-    }
-    function kick(){ if(!raf) raf = requestAnimationFrame(glide); }
-    addEventListener('pointermove', function(e){ tx = e.clientX; ty = e.clientY; kick(); }, {passive:true});
-    document.addEventListener('pointerover', function(e){
-      var hit = e.target.closest && e.target.closest('[data-video]');
-      want = hit ? 1 : 0;
-      cur.classList.toggle('on', !!hit);
-      kick();
-    });
-    addEventListener('blur', function(){ want = 0; cur.classList.remove('on'); kick(); });
+  var gal=document.querySelector('.gallery'),gb=document.querySelectorAll('.gal-nav .icon-btn');
+  if(gal&&gb.length===2){
+    var upd=function(){var max=gal.scrollWidth-gal.clientWidth-2;gb[0].disabled=gal.scrollLeft<=2;gb[1].disabled=gal.scrollLeft>=max};
+    [].forEach.call(gb,function(btn){btn.addEventListener('click',function(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;gal.scrollBy({left:Number(btn.getAttribute('data-dir'))*gal.clientWidth*.8,behavior:rm?'auto':'smooth'})})});
+    gal.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
   }
-
-  /* layered cover: the title slides behind the mast as the pointer moves */
-  if(FINE && !RM){
-    [].slice.call(document.querySelectorAll('.shot.layered')).forEach(function(s){
-      s.addEventListener('pointermove', function(e){
-        var r = s.getBoundingClientRect();
-        s.style.setProperty('--mx', (((e.clientX - r.left) / r.width) * 2 - 1).toFixed(3));
-      }, {passive:true});
-      s.addEventListener('pointerleave', function(){ s.style.setProperty('--mx', '0'); });
-    });
-  }
-
-  /* modal */
-  var modal = document.getElementById('modal'), box = document.getElementById('box'), last = null;
-  function open(html, vid){
-    last = document.activeElement;
-    box.className = 'box' + (vid ? ' vid' : '');
-    box.innerHTML = html;
-    modal.classList.add('open');
-    document.body.classList.add('locked');
-    cur.classList.remove('on');
-    document.getElementById('x').focus();
-  }
-  function close(){
-    modal.classList.remove('open');
-    box.innerHTML = '';
-    document.body.classList.remove('locked');
-    if(last && last.focus) last.focus();
-  }
-  document.getElementById('x').addEventListener('click', close);
-  document.getElementById('bd').addEventListener('click', close);
-  addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) close(); });
-
-  function bind(sel, fn){
-    [].slice.call(document.querySelectorAll(sel)).forEach(function(el){
-      el.addEventListener('click', function(){ fn(el); });
-      el.addEventListener('keydown', function(e){
-        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); fn(el); }
-      });
-    });
-  }
-  bind('[data-video]', function(el){
-    open('<iframe src="https://www.youtube-nocookie.com/embed/' + el.getAttribute('data-video') +
-      '?autoplay=1&rel=0&modestbranding=1" title="' + (el.getAttribute('data-title') || 'Video') +
-      '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen></iframe>', true);
-  });
-  bind('[data-img]', function(el){
-    open('<img src="' + el.getAttribute('data-img') + '" alt="">', false);
-  });
-  bind('[data-reel]', function(el){
-    open('<video src="' + el.getAttribute('data-reel') +
-      '" controls autoplay playsinline preload="metadata"></video>', true);
-  });
-
-  /* stubs: only fetch clips once a section is actually switched on */
-  ['reel','shortform'].forEach(function(id){
-    var s = document.getElementById(id);
-    if(!s || s.hidden) return;
-    [].slice.call(s.querySelectorAll('video[data-src]')).forEach(function(v){
-      v.src = v.getAttribute('data-src');
-      var play = v.play(); if(play && play.catch) play.catch(function(){});
-    });
-  });
 })();
 </script>
 </body>

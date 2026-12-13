@@ -1,5 +1,6 @@
 # Large camera-original photos — only the optimized assets/gallery/web/ copies are deployed
 assets/gallery/*.jpg
+video/assets/gallery/*.jpg
 
 # Local tooling / editor / OS cruft
 .claude/
