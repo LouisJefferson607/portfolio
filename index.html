@@ -403,6 +403,32 @@ html.js .reveal.in{opacity:1;transform:none}
   .parts{grid-template-columns:minmax(0,1fr)}
 }
 
+
+/* Asset Collector extras */
+.ac-inside,.booklet,.webbook,.clia{margin-top:clamp(48px,5.5vw,80px)}
+.shots3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.shots3 figure,.webbook figure{margin:0;min-width:0;background:var(--s2);border-radius:var(--r-l);padding:12px}
+.shots3 img,.webbook img{width:100%;border-radius:10px;box-shadow:var(--e1)}
+.shots3 figcaption,.webbook figcaption{padding:2px 4px 0}
+.shots3 figcaption b{color:var(--ink);font-weight:500}
+.split-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px 64px;align-items:end}
+.split-head p{margin:0;font-size:17px;max-width:36em}
+.booklet .gal-bar{margin-top:24px}
+.gallery.pages img{height:clamp(320px,34vw,520px);border-radius:6px;box-shadow:var(--e1)}
+.gallery.pages{padding:6px 2px 20px}
+.webbook{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.webbook .wb-text{grid-column:1/-1;max-width:44em}
+.webbook .wb-text p{font-size:17px;margin:12px 0 0}
+.clia>p{font-size:17px;max-width:44em;margin:0 0 20px}
+@media (max-width:900px){
+  .split-head{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .webbook{grid-template-columns:minmax(0,1fr)}
+  .shots3{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:calc(-1*clamp(20px,4vw,56px));padding:0 clamp(20px,4vw,56px) 12px;scroll-padding-inline:clamp(20px,4vw,56px);scrollbar-width:thin}
+  .shots3 figure{scroll-snap-align:start}
+}
+
 /* ---------- big screens: 1440p, 4K and ultrawide ---------- */
 @media (min-width:1800px){
   .wrap{max-width:1640px}
@@ -459,7 +485,13 @@ html.js .reveal.in{opacity:1;transform:none}
   #rates>.journey .iter li::before{top:4px}
   #rates>.journey .iter li::after{left:6px;right:auto;top:24px;bottom:2px;width:2px;height:auto}
 
-  #assets{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". shot" "head shot" "body shot" ". shot" "journey journey" "learn learn"}
+  #assets{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". shot" "head shot" "body shot" ". shot" "inside inside" "print print" "web web" "clia clia" "journey journey" "learn learn"}
+  #assets>.ac-inside{grid-area:inside}
+  #assets>.booklet{grid-area:print}
+  #assets>.webbook{grid-area:web;grid-template-columns:minmax(0,1fr) minmax(0,.71fr) minmax(0,.71fr);column-gap:16px}
+  #assets>.webbook .wb-text{grid-column:auto;align-self:center;padding-right:clamp(48px,3vw,124px)}
+  #assets>.clia{grid-area:clia}
+  .gallery.pages img{height:clamp(480px,21vw,640px)}
 
   #ads{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". lk" "head lk" "body lk" ". lk" ". lknote" "journey journey" "voice vbody" "vjourney vjourney" "learn learn"}
   #ads>.lk{grid-area:lk}
@@ -851,6 +883,44 @@ html.js .reveal.in{opacity:1;transform:none}
     <div><h3>Collected from where it ran</h3><p>Collateral is now gathered from where it actually ran: Meta ads, emails and SMS, organic posts, press, the website and YouTube. One set of counting rules reproduces the official figures, and a short brief turns that into an A3 booklet with an editable PowerPoint, plus a web version with a press map and an activity explorer.</p><p>All of it also lands in the Asset Collector, one search over about 22,000 items. Search a campaign or a deal code and you see everywhere it ran. The land team already uses it to find old campaigns. Spend never appears in anything a partner sees, and a check blocks publishing if it would.</p></div>
     <figure><img src="img/booklet-spread.webp" width="794" height="600" alt="A booklet page showing an Early Bird ad as it ran in the Herald Sun" loading="lazy" style="border-radius:16px;box-shadow:var(--e2)"><figcaption>From a partner booklet: the Early Bird spread as it ran in the Herald Sun on 1 November 2026.</figcaption></figure>
   </div>
+  <div class="ac-inside reveal">
+    <div class="j-head"><h3>Inside the Asset Collector</h3><span>Real screens, figures blurred</span></div>
+    <div class="shots3">
+      <figure><img src="img/ac-pack.webp" width="1600" height="960" alt="A search for Oceania press FY26 showing the partner's booklet pack: what was collected by channel and month, with the press ads below" loading="lazy"><figcaption><b>A partner's booklet pack.</b> Everything that ran for one cruise line, by channel and month, with the ads underneath.</figcaption></figure>
+      <figure><img src="img/ac-deal.webp" width="1600" height="960" alt="The deal view for Ultimate Escape to Fijian Island Paradise across email, SMS and paid social, with the campaigns it was part of" loading="lazy"><figcaption><b>One deal, every channel.</b> A package across email, SMS and paid social, and the campaigns it belonged to.</figcaption></figure>
+      <figure><img src="img/ac-ad.webp" width="1600" height="960" alt="A My Cruises Facebook ad for a New York, Iceland and Greenland itinerary, with its live dates, landing page and other versions" loading="lazy"><figcaption><b>An ad and everywhere it ran.</b> Live dates, the landing page and every version. Performance shows, spend never does.</figcaption></figure>
+    </div>
+  </div>
+  <div class="booklet reveal">
+    <div class="split-head"><h3 class="h3big">The booklet</h3><p>An A3 book of about 140 pages and an editable PowerPoint, built from a short brief. These pages are from the Holland America booklet for January to November 2026. Every figure is blurred.</p></div>
+    <div class="gal-bar"><p>Pages from a partner booklet</p><div class="gal-nav"><button class="icon-btn" type="button" data-dir="-1" aria-label="Scroll back"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button><button class="icon-btn" type="button" data-dir="1" aria-label="Scroll on"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></button></div></div>
+    <div class="gallery pages" aria-label="Pages from a partner booklet" tabindex="0">
+      <figure><img src="img/bk-cover.webp" width="760" height="1075" alt="The co-branded cover: Holland America, Savour the Journey, Press and Digital Activity, January to November 2026" loading="lazy"><figcaption>Co-branded cover</figcaption></figure>
+      <figure><img src="img/bk-journeys.webp" width="760" height="1076" alt="Package journeys: each Holland America package as a row, with dots for the press, paid social and email activity it had" loading="lazy"><figcaption>Package journeys across channels</figcaption></figure>
+      <figure><img src="img/bk-activity.webp" width="760" height="1075" alt="Activity and bookings together: columns for what ran each month and a line for bookings" loading="lazy"><figcaption>Activity and bookings together</figcaption></figure>
+      <figure><img src="img/bk-press.webp" width="760" height="1076" alt="Press placements, with a fan of the real newspaper ads" loading="lazy"><figcaption>Press placements</figcaption></figure>
+      <figure><img src="img/bk-inprint.webp" width="760" height="1075" alt="In print: the Early Bird double-page spread in the Melbourne Herald Sun on 1 November 2026" loading="lazy"><figcaption>In print: the ad in an open newspaper</figcaption></figure>
+      <figure><img src="img/bk-papers.webp" width="760" height="1075" alt="Where the papers went: a dot map of placements by masthead city across Australia and New Zealand" loading="lazy"><figcaption>Where the papers went</figcaption></figure>
+      <figure><img src="img/bk-social.webp" width="760" height="1075" alt="Paid social: the Facebook and Instagram campaigns, with three phone mock-ups of the ads" loading="lazy"><figcaption>Paid social</figcaption></figure>
+      <figure><img src="img/bk-leaderboard.webp" width="760" height="1075" alt="Creative leaderboard: the eight paid creatives that drove the most clicks, with their thumbnails" loading="lazy"><figcaption>Creative leaderboard</figcaption></figure>
+      <figure><img src="img/bk-edm.webp" width="760" height="1076" alt="EDM sends: the Holland America emails fanned out as a 3D deck" loading="lazy"><figcaption>Every EDM, as a 3D deck</figcaption></figure>
+      <figure><img src="img/bk-travellers.webp" width="760" height="1075" alt="Where we sent travellers: destinations of the promoted packages, as circles sized by how many packages went there" loading="lazy"><figcaption>Where we sent travellers</figcaption></figure>
+    </div>
+  </div>
+  <div class="webbook reveal">
+    <div class="wb-text"><h3 class="h3big">The interactive booklet</h3><p>The same booklet as a web page a partner can click through. Figures count up, a click on a month shows everything that ran, there's a press map, daily reach with the top creative for each day, a wall of every email and post, and originals that zoom.</p><p>Nothing to print or post, and easier to take in than 140 pages. Built for Holland America and The Warwick Fiji.</p></div>
+    <figure><img src="img/web-hero.webp" width="1600" height="960" alt="The web booklet's opening screen: Holland America, Press and digital activity, January to November 2026, with the headline figures blurred" loading="lazy"><figcaption>The opening screen, with the headline figures blurred.</figcaption></figure>
+    <figure><img src="img/web-reach.webp" width="1600" height="960" alt="Reach, day by day: a chart of paid social reach with the top creative on a highlighted day, figures blurred" loading="lazy"><figcaption>Reach, day by day. Hover a day to see the creative that was running.</figcaption></figure>
+  </div>
+  <div class="clia reveal" id="clia">
+    <div class="j-head"><h3>The same data, as an award entry</h3><span>CLIA Cruise Month 2026, figures blurred</span></div>
+    <p>My Cruises' entry for Campaign of the Year, Australasia's #1 Cruise Fan, was built the same way. The whole October campaign was collected from every channel and delivered as an interactive website, a review deck and an editable PowerPoint, with real fan entries woven through.</p>
+    <div class="shots3">
+      <figure><img src="img/clia-delivered.webp" width="1400" height="788" alt="What October delivered: the campaign's results across paid social, organic posts, press ads and EDM sends, figures blurred" loading="lazy"><figcaption>What October delivered</figcaption></figure>
+      <figure><img src="img/clia-calendar.webp" width="1400" height="788" alt="Every day of October: a calendar of what went out each day, by channel" loading="lazy"><figcaption>Every day of October</figcaption></figure>
+      <figure><img src="img/clia-map.webp" width="1400" height="788" alt="Where the ads ran: press ads by city on a dot map, with a fan's competition entry blurred" loading="lazy"><figcaption>Where the ads ran</figcaption></figure>
+    </div>
+  </div>
   <div class="journey reveal">
     <div class="j-head"><h3>How it got here</h3><span>April to December 2026</span></div>
     <ol class="iter">
@@ -858,7 +928,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <li><span class="when">First plan</span><b>Screenshots</b><p>Capture every ad as a screenshot. Collecting straight from each platform, read-only, replaced it.</p></li>
       <li><span class="when">Counting</span><b>Match the official numbers</b><p>One set of rules reproduces all five of last financial year's official booklets, re-checked against seven after every change.</p></li>
       <li><span class="when">Clean-up</span><b>What the counts turned up</b><p>The counts found sends nobody had reported, and about 2,100 wrongly filed files that were then removed.</p></li>
-      <li><span class="when">Booklet</span><b>From a brief</b><p>An A3 booklet of about 140 pages and an editable PowerPoint. The booklet team's comments went in the same day.</p></li>
+      <li><span class="when">Booklet</span><b>From a brief</b><p>An A3 booklet of about 140 pages and an editable PowerPoint, then a web version to click through. The booklet team's comments went in the same day.</p></li>
       <li class="now"><span class="when">2 December</span><b>Asset Collector</b><p>One search over 22,000 items and 3,377 deals, with a Report a mistake button on every result.</p></li>
     </ol>
   </div>
@@ -1135,7 +1205,7 @@ html.js .reveal.in{opacity:1;transform:none}
     <p class="lead">Campaign entries, brand systems, converters and coaching, mostly for Ignite Travel Group.</p>
   </div>
   <div class="more">
-    <div class="bx b-img reveal"><span class="kicker">My Cruises</span><h3>Australasia's #1 Cruise Fan</h3><p>Our entry for Campaign of the Year in CLIA Cruise Month 2026. I gathered the whole October campaign from every channel and built the entry as a website, a review deck and an editable PowerPoint. The 9,558 competition entries came straight out of Dynamics.</p><div class="pic"><img src="img/clia-entry.webp" width="1000" height="563" alt="The CLIA Cruise Month entry website" loading="lazy"></div></div>
+    <div class="bx b-img reveal"><span class="kicker">My Cruises</span><h3>Australasia's #1 Cruise Fan</h3><p>Our entry for Campaign of the Year in CLIA Cruise Month 2026. I gathered the whole October campaign from every channel and built the entry as a website, a review deck and an editable PowerPoint. The competition entries came straight out of Dynamics. <a href="#clia">See three slides</a>.</p><div class="pic"><img src="img/clia-entry.webp" width="1000" height="563" alt="The CLIA Cruise Month entry website" loading="lazy"></div></div>
     <div class="bx b-img reveal"><span class="kicker">Explorations by Norwegian</span><h3>Explorations brand guide</h3><p>Built in Getty Media Manager from the design system and published on 2 December 2026. <a href="https://brandguides.dam.gettyimages.com/explorations-by-norwegian-brand-guidelines">Open it</a>.</p><div class="pic"><img src="img/brand-guide.webp" width="1200" height="600" alt="The Explorations by Norwegian brand guide" loading="lazy"></div></div>
     <div class="bx reveal"><h3>Getty video library</h3><p>More than 1,700 videos and images cut, checked and tagged into the company's DAM, for a fifth or less of what it costs to do by hand.</p><span class="meta">Ignite Travel Group</span></div>
     <div class="bx reveal"><h3>Editable PowerPoint and Word</h3><p>Converters that turn anything laid out as a web page into a PowerPoint or Word file with real text boxes, so the team can edit what the tools make.</p><span class="meta">Ignite Travel Group</span></div>
@@ -1222,12 +1292,13 @@ html.js .reveal.in{opacity:1;transform:none}
     vids.forEach(function(v){vio.observe(v)});
   }
 
-  var gal=document.querySelector('.gallery'),gb=document.querySelectorAll('.gal-nav .icon-btn');
-  if(gal&&gb.length===2){
+  [].forEach.call(document.querySelectorAll('.gal-bar'),function(bar){
+    var gal=bar.nextElementSibling,gb=bar.querySelectorAll('.gal-nav .icon-btn');
+    if(!gal||!gal.classList.contains('gallery')||gb.length!==2)return;
     var upd=function(){var max=gal.scrollWidth-gal.clientWidth-2;gb[0].disabled=gal.scrollLeft<=2;gb[1].disabled=gal.scrollLeft>=max};
     [].forEach.call(gb,function(btn){btn.addEventListener('click',function(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;gal.scrollBy({left:Number(btn.getAttribute('data-dir'))*gal.clientWidth*.8,behavior:rm?'auto':'smooth'})})});
     gal.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
-  }
+  });
 })();
 </script>
 </body>
