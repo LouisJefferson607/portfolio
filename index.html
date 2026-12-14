@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Louis Jefferson portfolio</title>
-<meta name="description" content="Louis Jefferson builds creative tools and AI workflows for travel brands: Ignite Travel Group, Ahipara Luxury Travel, and his own projects.">
+<meta name="description" content="Louis Jefferson makes videos and builds the tools behind them: AI workflows, internal tools and video systems. Gold Coast, Australia.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://louisjefferson.com/">
 <meta property="og:title" content="Louis Jefferson">
-<meta property="og:description" content="I make videos and build tools for travel brands. Videographer at Ignite Travel Group, Gold Coast, Australia.">
+<meta property="og:description" content="I make videos and build the tools behind them: AI workflows, internal tools and video systems. Gold Coast, Australia.">
 <meta property="og:image" content="https://louisjefferson.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -86,6 +86,17 @@ figcaption{font-size:15px;line-height:1.45;color:var(--ink3);margin-top:12px}
 .menu:hover{background:var(--s2)}
 .menu svg{width:24px;height:24px;margin:auto;display:block}
 
+.regstills,.reveals{margin-top:clamp(48px,5.5vw,80px)}
+.shots3.photos figure{background:none;padding:0}
+.shots3.photos img{border-radius:var(--r-l);box-shadow:none;aspect-ratio:16/9;object-fit:cover}
+.reveals video{display:block;width:100%;height:auto;aspect-ratio:1536/648;border-radius:20px;background:#687787}
+.reveals figcaption{max-width:54em}
+.reveals figcaption b{color:var(--ink);font-weight:500}
+.bx .pic video,.card .pic video{display:block;width:100%;height:100%;object-fit:cover}
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);margin:0 0 14px}
+.seg button{height:34px;padding:0 14px;border-radius:999px;border:0;background:transparent;font:500 14px/1 var(--font);color:var(--ink2);cursor:pointer}
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:var(--pc);color:var(--on-pc)}
 /* hero */
 .hero{padding-top:clamp(48px,7vw,104px)}
 .hero h1{font-size:clamp(36px,4.6vw,68px);line-height:1.05;max-width:15em}
@@ -453,7 +464,7 @@ html.js .reveal.in{opacity:1;transform:none}
   .hero .actions{grid-area:actions}
   .hero-grid{grid-area:tiles;margin-top:0;height:auto;aspect-ratio:16/10;max-height:calc(100vh - 200px)}
 
-  .logo-grid{grid-template-columns:repeat(16,minmax(0,1fr));max-width:none;gap:24px 28px}
+  .logo-grid{grid-template-columns:repeat(8,minmax(0,1fr));max-width:1760px;gap:24px 64px}
   .logo-grid img{height:26px}.logo-grid img.mid{height:32px}.logo-grid img.tall{height:44px}
 
   .cards{grid-template-columns:repeat(6,minmax(0,1fr))}
@@ -493,8 +504,9 @@ html.js .reveal.in{opacity:1;transform:none}
   #assets>.clia{grid-area:clia}
   .gallery.pages img{height:clamp(480px,21vw,640px)}
 
-  #ads{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". lk" "head lk" "body lk" ". lk" ". lknote" "journey journey" "voice vbody" "vjourney vjourney" "learn learn"}
+  #ads{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". lk" "head lk" "body lk" ". lk" ". lknote" ". reveals" "journey journey" "voice vbody" "vjourney vjourney" "learn learn"}
   #ads>.lk{grid-area:lk}
+  #ads>.reveals{grid-area:reveals}
   #ads>p{grid-area:lknote}
   #ads>#voice{grid-area:voice}
   #ads>#voice~.grid2{grid-area:vbody;margin-top:clamp(56px,7vw,96px)}
@@ -505,7 +517,8 @@ html.js .reveal.in{opacity:1;transform:none}
   #compass>.grid2+div{grid-area:passes}
   #compass .passes{grid-template-columns:repeat(6,minmax(0,1fr))}
 
-  #regatta{grid-template-areas:"head body" "journey journey" "learn learn"}
+  #regatta{grid-template-areas:"head body" "stills stills" "journey journey" "learn learn"}
+  #regatta>.regstills{grid-area:stills}
   #regatta>.grid2{margin-top:0}
 
   /* the book band */
@@ -524,8 +537,8 @@ html.js .reveal.in{opacity:1;transform:none}
   .learn h3{margin:0}
 
   /* after hours: three cards in a row */
-  .lab{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .lab .feature{grid-column:auto;grid-template-columns:minmax(0,1fr);align-items:start}
+  .lab{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .lab .feature{grid-column:auto;grid-template-columns:minmax(0,1fr);align-items:start;align-content:start}
   .lab .feature .pic{align-self:auto}
   .lab .feature .body{padding:22px 28px 28px}
   .gallery img{height:clamp(340px,13vw,440px)}
@@ -549,7 +562,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <a href="#ahipara">Ahipara</a>
       <a href="#book">Book</a>
       <a href="#ads">Ads</a>
-      <a href="#lab">After hours</a>
+      <a href="#lab">Own projects</a>
       <a href="#films">Films</a>
       <a href="#about">About</a>
     </nav>
@@ -561,16 +574,16 @@ html.js .reveal.in{opacity:1;transform:none}
 <main id="top">
 <section class="wrap hero">
   <p class="eyebrow">Louis Jefferson · Gold Coast, Australia</p>
-  <h1>I make videos and build tools for travel brands.</h1>
-  <p class="lead">I'm a videographer at Ignite Travel Group. In 2026 I built the tools its creative team now uses to make deal videos and partner booklets, and the website, photo library and rates system for my family's luxury travel company in New Zealand. I still shoot and edit.</p>
+  <h1>I make videos and build the tools behind them.</h1>
+  <p class="lead">I'm a videographer at Ignite Travel Group. In 2026 I also built the tools its creative team now uses to make deal videos and partner booklets, the website, photo library and rates system for my family's company, and a few apps of my own: a TV board, an office trivia game and a reading app. I still shoot and edit.</p>
   <div class="actions">
     <a class="btn btn-filled" href="#work">See the work</a>
     <a class="btn btn-tonal" href="book/">Open the book</a>
   </div>
   <div class="hero-grid">
-    <a class="tile t-a" href="#ahipara"><img src="img/ahi-home.webp" width="1600" height="1000" alt="The Ahipara Luxury Travel homepage: a helicopter on a snowy ridge and the line Twenty-five years. Not one journey ever repeated." fetchpriority="high"><span class="tag">Ahipara Luxury Travel</span></a>
+    <a class="tile t-a" href="#ahipara"><img src="img/ahi-home.webp" width="1600" height="1000" alt="The Ahipara Luxury Travel homepage: a helicopter on a snowy ridge and the line Twenty-five years. Not one journey ever repeated." fetchpriority="high"><span class="tag">Ahipara, rebuilt online</span></a>
     <a class="tile t-b" href="#deal"><img src="img/deal-ui.webp" width="1600" height="863" alt="Tac Deal Animator building a cruise deal: package details, matched footage and a video preview"><span class="tag">Tac Deal Animator</span></a>
-    <a class="tile t-c" href="#rates"><img src="img/rates-check.webp" width="1600" height="1000" alt="Ahipara Rates: rates read from a supplier's sheet, shown beside the sheet for checking"><span class="tag">Ahipara Rates</span></a>
+    <a class="tile t-c" href="#morning"><img src="img/mb-board.webp" width="1600" height="900" alt="Morning Board at 6:40 am: the time, the weather, what's next, a row of today's plans, and an ink drawing of the coast"><span class="tag">Morning Board</span></a>
   </div>
 </section>
 
@@ -578,21 +591,13 @@ html.js .reveal.in{opacity:1;transform:none}
   <h2 class="logos-title" id="logos-title">Companies I've worked with</h2>
   <ul class="logo-grid">
     <li><a href="#deal" title="See Tac Deal Animator"><img src="img/logos/ignite.svg" alt="Ignite Travel Group" loading="lazy"></a></li>
-    <li><a href="#ahipara" title="See the Ahipara work"><img src="img/logos/ahipara.webp" alt="Ahipara Luxury Travel" class="mid" loading="lazy"></a></li>
-    <li><a href="https://louisjefferson.com/video/" title="See my film work"><img src="img/logos/royal-caribbean.svg" alt="Royal Caribbean" loading="lazy"></a></li>
-    <li><a href="#compass" title="See the Compass Guides film"><img src="img/logos/explorations.webp" alt="Explorations by Norwegian" loading="lazy"></a></li>
     <li><a href="https://louisjefferson.com/video/" title="See my film work"><img src="img/logos/9news.svg" alt="9News" loading="lazy"></a></li>
+    <li><a href="#ahipara" title="See the Ahipara work"><img src="img/logos/ahipara.webp" alt="Ahipara Luxury Travel" class="mid" loading="lazy"></a></li>
     <li><a href="https://louisjefferson.com/video/" title="See my film work"><img src="img/logos/sunrise.webp" alt="Sunrise" class="mid" loading="lazy"></a></li>
+    <li><a href="#compass" title="See the Compass Guides film"><img src="img/logos/explorations.webp" alt="Explorations by Norwegian" loading="lazy"></a></li>
     <li><a href="https://louisjefferson.com/video/" title="See my film work"><img src="img/logos/suns.webp" alt="Gold Coast Suns" class="tall" loading="lazy"></a></li>
     <li><a href="#deal" title="See Tac Deal Animator"><img src="img/logos/mycruises.svg" alt="MyCruises" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/myholiday.svg" alt="MyHoliday" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/myqueensland.svg" alt="MyQueensland" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/myfiji.svg" alt="MyFiji" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/mybali.svg" alt="MyBali" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/myhawaii.svg" alt="MyHawaii" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/mymaldives.svg" alt="MyMaldives" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/mythailand.svg" alt="MyThailand" loading="lazy"></a></li>
-    <li><a href="#ads" title="See the sale lockups and voice-overs"><img src="img/logos/myvanuatu.svg" alt="MyVanuatu" loading="lazy"></a></li>
+    <li><a href="https://louisjefferson.com/video/" title="See my film work"><img src="img/logos/royal-caribbean.svg" alt="Royal Caribbean" loading="lazy"></a></li>
   </ul>
 </section>
 
@@ -602,12 +607,12 @@ html.js .reveal.in{opacity:1;transform:none}
     <p class="lead">Tools, systems, a book and a film, for Ignite's creative team and my family's company. The numbers come from the projects themselves.</p>
   </div>
   <div class="cards">
-    <a class="card reveal" href="#deal"><div class="pic"><img src="img/deal-ui.webp" width="1600" height="863" alt="" loading="lazy"></div><div class="body"><span class="org">Ignite Travel Group</span><h3>Tac Deal Animator</h3><p>A package link in, a pack of deal videos and Facebook ads out. Two to three hours of work now takes about twenty minutes.</p><span class="go">Read more</span></div></a>
-    <a class="card reveal" href="#ahipara"><div class="pic"><img src="img/ahi-home.webp" width="1600" height="1000" alt="" loading="lazy"></div><div class="body"><span class="org">Ahipara Luxury Travel</span><h3>A luxury travel company, rebuilt online</h3><p>A new website, a content system with an AI assistant, a captioned partner photo library and a CRM holding every past journey.</p><span class="go">Read more</span></div></a>
-    <a class="card reveal" href="#rates"><div class="pic"><img src="img/rates-check.webp" width="1600" height="1000" alt="" loading="lazy"></div><div class="body"><span class="org">Ahipara Luxury Travel</span><h3>Ahipara Rates</h3><p>Claude reads supplier rate sheets, staff check them side by side, and booking-system import files come out the other end.</p><span class="go">Read more</span></div></a>
-    <a class="card reveal" href="#book"><div class="pic"><img src="img/book-1.webp" width="1600" height="1055" alt="" loading="lazy"></div><div class="body"><span class="org">Ahipara Luxury Travel</span><h3>By Sea and Air</h3><p>A book chapter set as seven spreads, with a route map that grows as you turn the pages. You can open it here.</p><span class="go">Read more</span></div></a>
-    <a class="card reveal" href="#assets"><div class="pic"><img src="img/asset-collector.webp" width="1600" height="930" alt="" loading="lazy"></div><div class="body"><span class="org">Ignite Travel Group</span><h3>Asset Collector and partner booklets</h3><p>One search over about 22,000 ads, emails, posts and press placements, and the partner booklets built from it.</p><span class="go">Read more</span></div></a>
-    <a class="card reveal" href="#compass"><div class="pic"><img src="media/cg-poster.webp" width="1280" height="720" alt="" loading="lazy" style="object-position:center"></div><div class="body"><span class="org">Explorations by Norwegian</span><h3>Compass Guides</h3><p>An animated wayfinding film for the TVs on board the ship Regatta, made with generative video.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#deal"><div class="pic"><img src="img/deal-ui.webp" width="1600" height="863" alt="" loading="lazy"></div><div class="body"><span class="org">Video automation</span><h3>Tac Deal Animator</h3><p>A package link in, a pack of deal videos and Facebook ads out. Two to three hours of work now takes about twenty minutes.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#ahipara"><div class="pic"><img src="img/ahi-home.webp" width="1600" height="1000" alt="" loading="lazy"></div><div class="body"><span class="org">Web, CRM and AI</span><h3>A 25-year-old company, rebuilt online</h3><p>A new website, a content system with an AI assistant, a captioned partner photo library and a CRM holding every past journey.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#rates"><div class="pic"><img src="img/rates-check.webp" width="1600" height="1000" alt="" loading="lazy"></div><div class="body"><span class="org">AI document reading</span><h3>Ahipara Rates</h3><p>Claude reads supplier rate sheets, staff check them side by side, and booking-system import files come out the other end.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#book"><div class="pic"><img src="img/book-1.webp" width="1600" height="1055" alt="" loading="lazy"></div><div class="body"><span class="org">Interactive book</span><h3>By Sea and Air</h3><p>A book chapter set as seven spreads, with a route map that grows as you turn the pages. You can open it here.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#assets"><div class="pic"><img src="img/asset-collector.webp" width="1600" height="930" alt="" loading="lazy"></div><div class="body"><span class="org">Search and data</span><h3>Asset Collector and partner booklets</h3><p>One search over about 22,000 ads, emails, posts and press placements, and the partner booklets built from it.</p><span class="go">Read more</span></div></a>
+    <a class="card reveal" href="#compass"><div class="pic"><img src="media/cg-poster.webp" width="1280" height="720" alt="" loading="lazy" style="object-position:center"></div><div class="body"><span class="org">Generative film</span><h3>Compass Guides</h3><p>An animated wayfinding film for the TVs on board the ship Regatta, made with generative video.</p><span class="go">Read more</span></div></a>
   </div>
 </section>
 
@@ -662,7 +667,7 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- Ahipara -->
 <section class="wrap section" id="ahipara">
   <div class="case-head reveal">
-    <div><p class="eyebrow">Ahipara Luxury Travel · My family's company · 2026</p><h2>A luxury travel company, rebuilt online</h2></div>
+    <div><p class="eyebrow">Ahipara Luxury Travel · My family's company · 2026</p><h2>A 25-year-old company, rebuilt online</h2></div>
     <div><p class="lead">Ahipara designs private journeys through New Zealand for ultra-high-net-worth travellers. This year I rebuilt how the company works online, from the site its guests see to the systems its team runs on. The new site went live at <a href="https://ahipara.com">ahipara.com</a> on 1 November.</p>
     <ul class="chips"><li>Next.js</li><li>Sanity</li><li>HubSpot</li><li>Claude API</li><li>Vercel</li></ul></div>
   </div>
@@ -957,6 +962,7 @@ html.js .reveal.in{opacity:1;transform:none}
     <figure><video muted loop playsinline preload="none" poster="media/lockup-lunar_lanterns.webp" data-src="media/lockup-lunar_lanterns.mp4" width="960" height="540" aria-label="Lunar New Year Sale lockup: red lanterns rise into place, the title types on and a teal bar slides in"></video><figcaption><b>Lunar New Year Sale</b> · Lanterns, 6.5 s</figcaption></figure>
   </div>
   <p class="reveal" style="font-size:15px;color:var(--ink3);margin-top:16px">Shown on grey here. The delivered files are transparent, ready to drop over footage.</p>
+  <figure class="reveals reveal"><video class="lazyv" muted loop playsinline preload="none" poster="media/vanuatu-12-takes.webp" data-src="media/vanuatu-12-takes.mp4" width="1536" height="648" aria-label="Twelve raw AI takes on the Vanuatu Uncovered lockup playing at once: a paint drop, a wave, sparks, a splash, a drawn mandala and more, each landing on the same title"></video><figcaption><b>One lockup, twelve reveals.</b> Every take from the first Vanuatu Uncovered batch, raw from Kling 3.0 and Seedance 2.5 and keyed onto grey. The mandala above is take three. Raw takes go soft on the lettering mid-move, so the finished ones dissolve onto the real artwork.</figcaption></figure>
   <div class="grid2 reveal">
     <div>
       <h3>How a lockup gets animated</h3>
@@ -986,7 +992,7 @@ html.js .reveal.in{opacity:1;transform:none}
 
   <div class="reveal" id="voice" style="margin-top:clamp(56px,7vw,96px)">
     <h3 class="h3big">Voice-overs with an Australian accent</h3>
-    <p class="lead" style="max-width:40em;margin:16px 0 0">Ad reads across Ignite's travel brands. No ready-made AI voice was Australian, so most of the work was in finding one, then writing scripts the way the voice needs to read them.</p>
+    <p class="lead" style="max-width:40em;margin:16px 0 0">Ad reads for Ignite's brands. No ready-made AI voice was Australian, so most of the work was in finding one, then writing scripts the way the voice needs to read them.</p>
   </div>
   <div class="grid2 reveal" style="margin-top:clamp(28px,3vw,40px)">
     <div>
@@ -1001,16 +1007,20 @@ html.js .reveal.in{opacity:1;transform:none}
     </div>
     <div>
       <div class="player">
-        <span class="kicker">Bula Bonus Sale · MyFiji, 27-second read</span>
-        <audio controls preload="none" src="media/vo-bula-27s.mp3"></audio>
-        <p>Steered into an Australian accent and an upbeat read with two tags, with the phone number written the way people say it.</p>
+        <div class="seg" role="group" aria-label="Accent"><button type="button" class="on" aria-pressed="true" data-read="au">Australian</button><button type="button" aria-pressed="false" data-read="nz">New Zealand</button></div>
+        <span class="kicker" data-au="Bula Bonus Sale · MyFiji, 27-second read" data-nz="Bula Bonus Sale · MyHoliday NZ, 27-second read">Bula Bonus Sale · MyFiji, 27-second read</span>
+        <audio controls preload="none" src="media/vo-bula-27s.mp3" data-au="media/vo-bula-27s.mp3" data-nz="media/vo-bula-nz-27s.mp3"></audio>
+        <p>One read for two markets, steered into each accent with a tag, with the phone number written the way people say it.</p>
       </div>
       <table class="vo-rules">
         <thead><tr><th>On the page</th><th>In the script</th></tr></thead>
         <tbody>
-          <tr><td>Our biggest sale of the year…</td><td>[Australian accent] [upbeat] Our biggest sale of the year…</td></tr>
-          <tr><td>myfiji.com</td><td>My Fiji dot com</td></tr>
-          <tr><td>1300 003 454</td><td>thirteen hundred, double oh three, four five four</td></tr>
+          <tr data-read="au"><td>Our biggest sale of the year…</td><td>[Australian accent] [upbeat] Our biggest sale of the year…</td></tr>
+          <tr data-read="nz" hidden><td>Our biggest sale of the year…</td><td>[New Zealand accent] [upbeat] Our biggest sale of the year…</td></tr>
+          <tr data-read="au"><td>myfiji.com</td><td>My Fiji dot com</td></tr>
+          <tr data-read="nz" hidden><td>myholiday.co.nz</td><td>My Holiday dot co dot nz</td></tr>
+          <tr data-read="au"><td>1300 003 454</td><td>thirteen hundred, double oh three, four five four</td></tr>
+          <tr data-read="nz" hidden><td>0800 654 180</td><td>oh eight hundred, six five four, one eight oh</td></tr>
           <tr><td>$3,000</td><td>three thousand dollars</td></tr>
           <tr><td>T&amp;Cs apply</td><td>A pause, then T's and C's apply</td></tr>
           <tr><td>CLIA</td><td>said "clea", like clear</td></tr>
@@ -1118,6 +1128,17 @@ html.js .reveal.in{opacity:1;transform:none}
       <div><dt>Masters</dt><dd>1.75 hours, split into chapters for the DAM and checked byte for byte</dd></div>
     </dl>
   </div>
+  <div class="regstills reveal">
+    <div class="j-head"><h3>From the drone footage</h3><span>Six of the stills, after the upscale</span></div>
+    <div class="shots3 photos">
+      <figure><img src="img/reg-still-1.webp" width="1600" height="900" alt="Regatta at anchor below the cliffs of a seaside town" loading="lazy"></figure>
+      <figure><img src="img/reg-still-2.webp" width="1600" height="900" alt="Regatta from directly above, cutting through dark blue water" loading="lazy"></figure>
+      <figure><img src="img/reg-still-3.webp" width="1600" height="900" alt="Regatta's bow and name, with a mountain on the horizon" loading="lazy"></figure>
+      <figure><img src="img/reg-still-4.webp" width="1600" height="900" alt="The pool deck from directly above: loungers around the pool and two hot tubs" loading="lazy"></figure>
+      <figure><img src="img/reg-still-5.webp" width="1600" height="900" alt="The stern and its white wake from directly above" loading="lazy"></figure>
+      <figure><img src="img/reg-still-6.webp" width="1600" height="900" alt="Regatta small on a calm blue sea, with a mountain behind" loading="lazy"></figure>
+    </div>
+  </div>
   <div class="journey reveal">
     <div class="j-head"><h3>How the stills got here</h3><span>85 stills from the drone footage</span></div>
     <ol class="iter">
@@ -1141,16 +1162,17 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- After hours -->
 <section class="wrap section" id="lab">
   <div class="sec-head reveal">
-    <div><p class="eyebrow">After hours</p><h2>Things I built for myself and the office</h2></div>
+    <div><p class="eyebrow">Own projects</p><h2>Things I built for myself and the office</h2></div>
     <p class="lead">Two of them run on my own Vercel account. Screens are shown with sample data and made-up names.</p>
   </div>
   <div class="lab">
     <article class="card feature reveal" id="morning"><div class="pic"><img src="img/mb-board.webp" width="1600" height="900" alt="Morning Board at 6:40 am: the time, the weather, what's next, a row of today's plans, and an ink drawing of the coast with a handwritten surf note" loading="lazy"></div><div class="body"><span class="org">Personal · Since October 2026</span><h3>Morning Board</h3><p>The TV in my bedroom wakes slowly like a sunrise alarm, then shows the day. Along the bottom is an ink drawing of my stretch of coast, drawn live: the sun and moon where they really are, the tide, the swell and the wind. The board writes notes in the margin when two things line up, like a clean surf window before my first meeting.</p><p>It has its own connector, so I can ask Claude from my phone to change it. Commands reach the TV through the cloud in about 30 seconds, and calendar entries sync to my Obsidian vault.</p><ul class="can" aria-label="What Claude can do on the board"><li>Add an event</li><li>Add a to-do</li><li>Capture a note</li><li>Write the morning front page</li><li>Open an app on the TV</li></ul></div></article>
     <article class="card reveal" id="shout"><div class="pic"><img src="img/fts-lobby.webp" width="1600" height="900" alt="First to Shout's big screen before a game, with a join code, a QR code and seven players" loading="lazy"></div><div class="body"><span class="org">For the office · <a href="https://cruisetrivia.io">cruisetrivia.io</a></span><h3>First to Shout</h3><p>Live trivia for the office. One screen runs the game, everyone joins on their phone with a code, and the first person to type the right answer takes the question. The marking forgives typos, accents and plurals, but never a different real answer. Five looks, picked in Setup.</p></div></article>
     <article class="card phones reveal" id="magpie"><div class="pic"><img src="img/magpie-card-1.webp" width="480" height="1039" alt="A Magpie card from a business book" loading="lazy"><img src="img/magpie-card-2.webp" width="480" height="1039" alt="A Magpie card on the hedgehog's dilemma" loading="lazy"><img src="img/magpie-trivia.webp" width="480" height="1039" alt="Magpie trivia after a correct answer, rating up 15" loading="lazy"></div><div class="body"><span class="org">Personal · November 2026</span><h3>Magpie</h3><p>Something better to scroll than the news: one card per swipe from a library of about 1,000 ideas. Trivia only asks about cards I've already seen, and my rating moves with the Elo formula chess sites use, so harder questions are worth more.</p></div></article>
+    <article class="card feature reveal" id="characters"><div class="pic"><video class="lazyv" muted loop playsinline preload="none" poster="media/party-chars.webp" data-src="media/party-chars.mp4" width="1280" height="720" aria-label="Three plain white 3D characters, Jellybean, Chonk and Noodle, taking turns to wave, cheer, jump and dance"></video></div><div class="body"><span class="org">For First to Shout · December 2026</span><h3>Party characters</h3><p>Jellybean, Chonk and Noodle stand in for the players in First to Shout. Each one was generated in Higgsfield, turned into a rigged 3D model and given six moves: idle, wave, cheer, dance, jump and fall.</p><p>In the game they take any colour and 18 accessories, from hats and masks to capes, wings and a jetpack, each pinned to a bone so it bounces along. Here they're plain white, rendered with three.js.</p></div></article>
   </div>
   <div class="gal-bar reveal"><p>More screens, with sample data</p><div class="gal-nav"><button class="icon-btn" type="button" data-dir="-1" aria-label="Scroll back"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button><button class="icon-btn" type="button" data-dir="1" aria-label="Scroll on"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></button></div></div>
-  <div class="gallery" aria-label="More screens from the after-hours projects" tabindex="0">
+  <div class="gallery" aria-label="More screens from my own projects" tabindex="0">
     <figure><img src="img/mb-evening.webp" width="960" height="540" alt="Morning Board at 7:40 pm, showing tonight and tomorrow" loading="lazy"><figcaption>Morning Board at 7:40 pm</figcaption></figure>
     <figure><img src="img/mb-night.webp" width="960" height="540" alt="Morning Board at 10:50 pm: a dim clock and the moon" loading="lazy"><figcaption>10:50 pm: the clock and the moon</figcaption></figure>
     <figure><img src="img/fts-phone-q.webp" width="480" height="1039" alt="First to Shout on a phone during a question" loading="lazy"><figcaption>A question on a phone</figcaption></figure>
@@ -1202,10 +1224,10 @@ html.js .reveal.in{opacity:1;transform:none}
 <section class="wrap section" id="more">
   <div class="sec-head reveal">
     <div><p class="eyebrow">Also in 2026</p><h2>Smaller builds</h2></div>
-    <p class="lead">Campaign entries, brand systems, converters and coaching, mostly for Ignite Travel Group.</p>
+    <p class="lead">Campaign entries, brand systems, converters and coaching.</p>
   </div>
   <div class="more">
-    <div class="bx b-img reveal"><span class="kicker">My Cruises</span><h3>Australasia's #1 Cruise Fan</h3><p>Our entry for Campaign of the Year in CLIA Cruise Month 2026. I gathered the whole October campaign from every channel and built the entry as a website, a review deck and an editable PowerPoint. The competition entries came straight out of Dynamics. <a href="#clia">See three slides</a>.</p><div class="pic"><img src="img/clia-entry.webp" width="1000" height="563" alt="The CLIA Cruise Month entry website" loading="lazy"></div></div>
+    <div class="bx b-img reveal"><span class="kicker">My Cruises · #LOVECRUISE</span><h3>Australasia's #1 Cruise Fan</h3><p>Our entry for Campaign of the Year in CLIA Cruise Month 2026. I gathered the whole October campaign from every channel and built the entry as a website, a review deck and an editable PowerPoint. The competition entries came straight out of Dynamics. <a href="#clia">See three slides</a>.</p><p>The campaign's face was a rubber-duck captain. I made him as green-screen clips with generative video, so editors could drop him into any cut.</p><div class="pic"><video class="lazyv" muted loop playsinline preload="none" poster="media/duck-captain.webp" data-src="media/duck-captain.mp4" width="960" height="540" aria-label="The rubber-duck captain, keyed onto a plain background: waving, hugging a red heart, then putting on sunglasses"></video></div></div>
     <div class="bx b-img reveal"><span class="kicker">Explorations by Norwegian</span><h3>Explorations brand guide</h3><p>Built in Getty Media Manager from the design system and published on 2 December 2026. <a href="https://brandguides.dam.gettyimages.com/explorations-by-norwegian-brand-guidelines">Open it</a>.</p><div class="pic"><img src="img/brand-guide.webp" width="1200" height="600" alt="The Explorations by Norwegian brand guide" loading="lazy"></div></div>
     <div class="bx reveal"><h3>Getty video library</h3><p>More than 1,700 videos and images cut, checked and tagged into the company's DAM, for a fifth or less of what it costs to do by hand.</p><span class="meta">Ignite Travel Group</span></div>
     <div class="bx reveal"><h3>Editable PowerPoint and Word</h3><p>Converters that turn anything laid out as a web page into a PowerPoint or Word file with real text boxes, so the team can edit what the tools make.</p><span class="meta">Ignite Travel Group</span></div>
@@ -1219,7 +1241,7 @@ html.js .reveal.in{opacity:1;transform:none}
 <section class="wrap section" id="films">
   <div class="sec-head reveal">
     <div><p class="eyebrow">Films</p><h2>I still make the films</h2></div>
-    <p class="lead">Explorations films on the My Cruises YouTube channel. View counts from December 2026. More of my film work, stills and clients are at <a href="https://louisjefferson.com/video/">louisjefferson.com/video</a>.</p>
+    <p class="lead">Explorations films on the My Cruises YouTube channel, with view counts from December 2026. My other film work, from LED stadium signage for the Gold Coast Suns to broadcast and paid social, is at <a href="https://louisjefferson.com/video/">louisjefferson.com/video</a>.</p>
   </div>
   <div class="films">
     <a class="film reveal" href="https://www.youtube.com/watch?v=3rHXc1qwLeE"><div class="pic"><img src="img/yt-fly-free.webp" width="800" height="450" alt="" loading="lazy"></div><b>Fly FREE to your exploration cruise</b><span>October 2026 · 267k views</span></a>
@@ -1236,7 +1258,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <p class="eyebrow">About</p>
       <h2>Videographer first, now building</h2>
       <div class="prose" style="margin-top:28px">
-        <p>I've made films for Ahipara Luxury Travel, my family's business, for years: helicopter flights, buggies, rafting and expeditions around New Zealand. I studied a Bachelor of Design Innovation, majoring in Media Design, with creative coding papers along the way. In February 2025 I joined Ignite Travel Group as a videographer.</p>
+        <p>I've made films for Ahipara Luxury Travel, my family's business, for years: helicopter flights, buggies, rafting and expeditions around New Zealand. I studied a Bachelor of Design Innovation, majoring in Media Design, with creative coding papers along the way. In February 2025 I joined Ignite Travel Group as a videographer. My film work has covered cruise ships, stadiums, broadcast and a great deal of paid social.</p>
         <p>In 2026 I started building with Claude, mostly after hours at first. My rule is that a tool isn't finished until someone else can run it, so each one ships with a handover guide and a named owner, and the time it saves is measured against how long the job took before.</p>
       </div>
     </div>
@@ -1283,7 +1305,7 @@ html.js .reveal.in{opacity:1;transform:none}
     Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)so.observe(el)});
   } else els.forEach(function(el){el.classList.add('in')});
 
-  var vids=[].slice.call(document.querySelectorAll('.lk video'));
+  var vids=[].slice.call(document.querySelectorAll('.lk video, video.lazyv'));
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var load=function(v){if(!v.getAttribute('src')){v.muted=true;v.setAttribute('src',v.getAttribute('data-src'))}};
   if(still||!('IntersectionObserver' in window)){vids.forEach(function(v){v.controls=true;v.preload='metadata';load(v)})}
@@ -1291,6 +1313,8 @@ html.js .reveal.in{opacity:1;transform:none}
     var vio=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.isIntersecting){load(v);var pr=v.play();if(pr&&pr.catch)pr.catch(function(){v.controls=true})}else if(!v.paused){v.pause()}})},{threshold:.35});
     vids.forEach(function(v){vio.observe(v)});
   }
+
+  (function(){var g=document.querySelector('.player .seg');if(!g)return;var pl=g.parentNode,a=pl.querySelector('audio'),k=pl.querySelector('.kicker'),rows=document.querySelectorAll('.vo-rules tr[data-read]');g.addEventListener('click',function(e){var b=e.target.closest('button[data-read]');if(!b||b.classList.contains('on'))return;var r=b.getAttribute('data-read'),was=!a.paused;[].forEach.call(g.querySelectorAll('button'),function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});a.pause();a.setAttribute('src',a.getAttribute('data-'+r));k.textContent=k.getAttribute('data-'+r);[].forEach.call(rows,function(tr){tr.hidden=tr.getAttribute('data-read')!==r});if(was){var pr=a.play();if(pr&&pr.catch)pr.catch(function(){})}})})();
 
   [].forEach.call(document.querySelectorAll('.gal-bar'),function(bar){
     var gal=bar.nextElementSibling,gb=bar.querySelectorAll('.gal-nav .icon-btn');
