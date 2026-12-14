@@ -402,6 +402,109 @@ html.js .reveal.in{opacity:1;transform:none}
   .proof figure{max-width:230px}
   .parts{grid-template-columns:minmax(0,1fr)}
 }
+
+/* ---------- big screens: 1440p, 4K and ultrawide ---------- */
+@media (min-width:1800px){
+  .wrap{max-width:1640px}
+  .hero-grid{height:clamp(580px,33vw,700px)}
+}
+@media (min-width:2200px){
+  .wrap{max-width:none;padding-inline:max(clamp(64px,4vw,140px),calc((100% - 3000px)/2))}
+  h2{font-size:clamp(64px,2.4vw,84px)}
+  h3{font-size:28px}
+  .lead{font-size:24px}
+  .grid2 p,.proof p{font-size:18px}
+  .learn li,.bx p,.card p{font-size:17px}
+  .learn b,.iter b{font-size:18px}
+  .iter p,figcaption{font-size:16px}
+  .sec-head .lead,.case-head .lead{max-width:36em}
+
+  /* hero: the words on the left, the three screens on the right */
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);column-gap:clamp(80px,4vw,140px);grid-template-rows:1fr auto auto auto auto 1fr;grid-template-areas:". tiles" "eyebrow tiles" "title tiles" "lead tiles" "actions tiles" ". tiles";padding-top:clamp(56px,3vw,96px)}
+  .hero>.eyebrow{grid-area:eyebrow}
+  .hero h1{grid-area:title;font-size:clamp(72px,3.3vw,116px);max-width:11em}
+  .hero .lead{grid-area:lead}
+  .hero .actions{grid-area:actions}
+  .hero-grid{grid-area:tiles;margin-top:0;height:auto;aspect-ratio:16/10;max-height:calc(100vh - 200px)}
+
+  .logo-grid{grid-template-columns:repeat(16,minmax(0,1fr));max-width:none;gap:24px 28px}
+  .logo-grid img{height:26px}.logo-grid img.mid{height:32px}.logo-grid img.tall{height:44px}
+
+  .cards{grid-template-columns:repeat(6,minmax(0,1fr))}
+
+  /* case studies: the story on the left, the screens on the right */
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.42fr);column-gap:clamp(80px,4vw,140px);align-items:start}
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta)>*{grid-column:1/-1}
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta)>.case-head{grid-area:head;grid-template-columns:minmax(0,1fr);margin-bottom:0;align-items:start}
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta)>figure.shot:first-of-type{grid-area:shot}
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta)>.stats{grid-area:stats}
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta)>.grid2{grid-area:body}
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta)>.journey{grid-area:journey}
+  :is(#deal,#ahipara,#rates,#assets,#ads,#compass,#regatta)>.learn{grid-area:learn}
+
+  #deal{grid-template-rows:1fr auto auto auto 1fr;grid-template-areas:". shot" "head shot" "stats shot" "body shot" ". shot" "strip strip" "journey journey" "learn learn"}
+  #deal>.strip{grid-area:strip}
+
+  #ahipara{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". shot" "head shot" "stats shot" ". shot" "bento bento" "journey journey" "learn learn"}
+  #ahipara>.bento{grid-area:bento;display:block;columns:3;column-gap:16px}
+  #ahipara .bento>.bx{break-inside:avoid;margin:0 0 16px}
+  #ahipara .bento .split{grid-template-columns:minmax(0,1fr)}
+
+  #rates{grid-template-rows:1fr auto auto auto 1fr;grid-template-areas:". shot" "head shot" "body shot" "stats shot" ". shot" "journey shot2" "learn learn"}
+  #rates>figure.shot:nth-of-type(2){grid-area:shot2;margin-top:clamp(48px,5.5vw,80px)}
+  #rates>.journey{align-self:center}
+  #rates>.journey .iter{grid-auto-flow:row;grid-auto-columns:auto;gap:0}
+  #rates>.journey .iter li{padding:0 0 22px 30px}
+  #rates>.journey .iter li:last-child{padding-bottom:0}
+  #rates>.journey .iter li::before{top:4px}
+  #rates>.journey .iter li::after{left:6px;right:auto;top:24px;bottom:2px;width:2px;height:auto}
+
+  #assets{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". shot" "head shot" "body shot" ". shot" "journey journey" "learn learn"}
+
+  #ads{grid-template-rows:1fr auto auto 1fr;grid-template-areas:". lk" "head lk" "body lk" ". lk" ". lknote" "journey journey" "voice vbody" "vjourney vjourney" "learn learn"}
+  #ads>.lk{grid-area:lk}
+  #ads>p{grid-area:lknote}
+  #ads>#voice{grid-area:voice}
+  #ads>#voice~.grid2{grid-area:vbody;margin-top:clamp(56px,7vw,96px)}
+  #ads>#voice~.journey{grid-area:vjourney}
+
+  #compass{grid-template-rows:1fr auto auto 1fr auto;grid-template-areas:". shot" "head shot" "body shot" ". shot" ". frames" "passes passes" "journey journey" "learn learn"}
+  #compass>.cg-frames{grid-area:frames}
+  #compass>.grid2+div{grid-area:passes}
+  #compass .passes{grid-template-columns:repeat(6,minmax(0,1fr))}
+
+  #regatta{grid-template-areas:"head body" "journey journey" "learn learn"}
+  #regatta>.grid2{margin-top:0}
+
+  /* the book band */
+  .band>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.42fr);column-gap:clamp(80px,4vw,140px);align-items:start;grid-template-rows:1fr auto auto 1fr;grid-template-areas:". fig" "head fig" "proof fig" ". fig" "spreads spreads" "journey journey" "learn learn" "note note"}
+  .band .sec-head{grid-area:head;grid-template-columns:minmax(0,1fr);margin-bottom:0}
+  .band>.wrap>figure{grid-area:fig}
+  .band>.wrap>figure img{width:100%}
+  .band .spreads{grid-area:spreads;margin-top:clamp(48px,5.5vw,80px)}
+  .band .proof{grid-area:proof}
+  .band .journey{grid-area:journey}
+  .band .learn{grid-area:learn}
+  .band .note{grid-area:note}
+
+  /* what I learned: the title in the story column, the lessons beside it */
+  .learn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.42fr);column-gap:clamp(80px,4vw,140px);align-items:start}
+  .learn h3{margin:0}
+
+  /* after hours: three cards in a row */
+  .lab{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .lab .feature{grid-column:auto;grid-template-columns:minmax(0,1fr);align-items:start}
+  .lab .feature .pic{align-self:auto}
+  .lab .feature .body{padding:22px 28px 28px}
+  .gallery img{height:clamp(340px,13vw,440px)}
+
+  .more{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .more .bx,.more .bx:nth-last-child(-n+2){grid-column:span 4}
+  .more .bx.b-img{grid-column:span 4;grid-row:span 2}
+
+  .about{grid-template-columns:minmax(0,1fr) minmax(0,1.42fr);column-gap:clamp(80px,4vw,140px)}
+  .about .prose p{max-width:36em}
+}
 </style>
 </head>
 <body>
